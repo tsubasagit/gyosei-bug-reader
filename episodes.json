@@ -4604,6 +4604,168 @@
         "niconico": "https://manga.nicovideo.jp/watch/mg1180223",
         "pixiv": "https://www.pixiv.net/artworks/152500387"
       }
+    },
+    {
+      "id": "29",
+      "number": 29,
+      "title": "シャッター、あけます",
+      "subtitle": "空き店舗対策（オープン・シャッター）",
+      "summary": "十二月。テツに、愛媛・新居浜の祖母からハガキが届く。「店をしまう。片づけに来い」。帰った商店街は、三十軒のうち十八軒がシャッター。さびた祖母の店のシャッターを、テツが黙って押し上げると――",
+      "published": "2026-11-30",
+      "tags": [
+        "空き店舗",
+        "シャッター商店街",
+        "商店街",
+        "新居浜",
+        "里帰り",
+        "履物屋"
+      ],
+      "title_en": "Opening the Shutters",
+      "subtitle_en": "Vacant Storefronts (Open Shutter)",
+      "summary_en": "December. A postcard arrives for Tetsu from his grandmother in Niihama, Ehime: \"I'm closing the shop. Come help clear it out.\" Back on the old shopping street, eighteen of the thirty shops are shuttered. Without a word, Tetsu shoves up the rusted shutter of his grandmother's store...",
+      "explain": {
+        "points": [
+          "全国の商店街の空き店舗率は平均13.59%（中小企業庁「令和3年度商店街実態調査」）。空き店舗がこの先「増える」と見る商店街が49.9%で最も多い答えでした。",
+          "閉まっているシャッターには、一軒ずつ理由があります。奥が住まい、倉庫にしている、家族が帰るかもしれない、さびて上がらない――開ければすぐ「店」になるわけではありません。",
+          "店は、そこに立つ人がいて店になります。貸す人と借りたい人のあいだには、両方の顔を知っている人が要ります。",
+          "空き店舗の活用を助ける補助金を設けている自治体もあります（新居浜市にも空き店舗活用の補助金があります）。中身や条件は自治体ごとに違います。",
+          "あかがね通り商店街、げんだ履物店、登場する店や人、軒数・値段は、作中だけの架空の設定です。"
+        ],
+        "sources": [
+          {
+            "label": "中小企業庁「令和3年度商店街実態調査報告書」",
+            "url": "https://www.chusho.meti.go.jp/shogyo/shogyo/2022/220408shoutengai.html"
+          }
+        ]
+      },
+      "pages": [
+        "p00.webp",
+        "p01.webp",
+        "p02.webp",
+        "p03.webp",
+        "p04.webp",
+        "p05.webp",
+        "p06.webp",
+        "p07.webp",
+        "p08.webp",
+        "p09.webp",
+        "p10.webp",
+        "p11.webp",
+        "p12.webp",
+        "p13.webp",
+        "p14.webp",
+        "p15.webp",
+        "p16.webp",
+        "p17.webp",
+        "p18.webp",
+        "p19.webp",
+        "p20.webp"
+      ],
+      "sizes": [
+        [
+          1545,
+          2246
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ],
+        [
+          1578,
+          2220
+        ]
+      ],
+      "hasCover": true,
+      "crop": {
+        "scale": 2.0,
+        "box": [
+          2,
+          10,
+          1580,
+          2230
+        ]
+      },
+      "genres": [
+        "商店街・産業",
+        "地域・まちおこし",
+        "出張回"
+      ],
+      "links": {
+        "niconico": "https://manga.nicovideo.jp/watch/mg1181538",
+        "pixiv": "https://www.pixiv.net/artworks/152663675"
+      }
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",

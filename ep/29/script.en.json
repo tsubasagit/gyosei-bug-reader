@@ -1,0 +1,1818 @@
+{
+  "episode": "29",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "panels": {
+        "1": [
+          0.0241,
+          0.0135,
+          0.9797,
+          0.464
+        ],
+        "2": [
+          0.602,
+          0.482,
+          0.9797,
+          0.7505
+        ],
+        "3": [
+          0.0241,
+          0.482,
+          0.5894,
+          0.7505
+        ],
+        "4": [
+          0.6692,
+          0.7685,
+          0.9797,
+          0.9892
+        ],
+        "5": [
+          0.3473,
+          0.7685,
+          0.6565,
+          0.9892
+        ],
+        "6": [
+          0.0241,
+          0.7685,
+          0.3346,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p1-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "赤嶺。ばあちゃんが、店をたたむんだと",
+          "en": "Akamine. My grandma's closing up her shop."
+        },
+        {
+          "id": "p1-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "片づけに来い、だってよ。やだね",
+          "en": "Says I gotta come help clear it out. No way."
+        },
+        {
+          "id": "p1-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "十二月。梨ヶ坂市役所・地下、特務トレンド係。",
+          "en": "December. Nashigasaka City Hall, the basement. The Special Trends Unit."
+        },
+        {
+          "id": "p1-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ビーサン、一生分!!",
+          "en": "A LIFETIME supply of flip-flops!!"
+        },
+        {
+          "id": "p1-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "課長、月曜は年休で!!",
+          "en": "Chief, I'm taking Monday off!!"
+        },
+        {
+          "id": "p1-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "ご実家は、大切になさってください",
+          "en": "Do take good care of your family home."
+        },
+        {
+          "id": "p1-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "課長、私も行きます",
+          "en": "Chief, I'll go with him."
+        },
+        {
+          "id": "p1-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "商工から回ってきた案、月曜しめきりで",
+          "en": "The proposal Commerce and Industry passed us is due Monday."
+        },
+        {
+          "id": "p1-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "小僧も来い。みかん食い放題だ",
+          "en": "You're coming too, kid. All the mandarins you can eat."
+        },
+        {
+          "id": "p1-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "日当と、みかんで行きます",
+          "en": "I'll go for the daily allowance. And the mandarins."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": {
+        "1": [
+          0.4144,
+          0.0135,
+          0.9797,
+          0.282
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4018,
+          0.282
+        ],
+        "3": [
+          0.3511,
+          0.3,
+          0.9797,
+          0.9703
+        ],
+        "4": [
+          0.0241,
+          0.3,
+          0.3384,
+          0.6261
+        ],
+        "5": [
+          0.0241,
+          0.6441,
+          0.3384,
+          0.9703
+        ]
+      },
+      "lines": [
+        {
+          "id": "p2-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "土曜。愛媛県、新居浜市。",
+          "en": "Saturday. Niihama City, Ehime Prefecture."
+        },
+        {
+          "id": "p2-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……こんなに、閉まってたか",
+          "en": "...Was it always this shut down?"
+        },
+        {
+          "id": "p2-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "三十軒のうち、十八軒。六割よ",
+          "en": "Eighteen outta thirty. Sixty percent."
+        },
+        {
+          "id": "p2-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ショータくん、全国の平均は",
+          "en": "Shota, what's the national average?"
+        },
+        {
+          "id": "p2-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "令和三年度の国の調べで、13.59%",
+          "en": "13.59%, per the government's fiscal 2021 survey.",
+          "note": "Japan's national survey of shopping districts (fiscal 2021) put the average storefront vacancy rate at 13.59%."
+        },
+        {
+          "id": "p2-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "四倍ちょっとですね",
+          "en": "So a little over four times that."
+        },
+        {
+          "id": "p2-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "遅い。はよせんか、テツ坊",
+          "en": "You're late. Hurry it up, Tetsu-bo.",
+          "note": "\"-bo\" is an affectionate suffix for a little boy; Grandma still calls grown-up Tetsu \"Tetsu-bo.\""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": {
+        "1": [
+          0.4144,
+          0.0135,
+          0.9797,
+          0.4153
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4018,
+          0.4153
+        ],
+        "3": [
+          0.4144,
+          0.4333,
+          0.9797,
+          0.7018
+        ],
+        "4": [
+          0.0241,
+          0.4333,
+          0.4018,
+          0.7018
+        ],
+        "5": [
+          0.602,
+          0.7198,
+          0.9797,
+          0.9883
+        ],
+        "6": [
+          0.0241,
+          0.7198,
+          0.5894,
+          0.9883
+        ]
+      },
+      "lines": [
+        {
+          "id": "p3-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じいさんと六十年よ。いまは日に三人",
+          "en": "Sixty years here with your grandpa. Now it's three customers a day."
+        },
+        {
+          "id": "p3-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "見本、片方だけなんですね",
+          "en": "The samples are only one of each pair, huh."
+        },
+        {
+          "id": "p3-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "両方出したら、持っていかれるけん",
+          "en": "Put out both and folks'd walk off with 'em."
+        },
+        {
+          "id": "p3-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "あの……貸したりは、なさらないんですか",
+          "en": "Um... have you ever thought about renting the place out?"
+        },
+        {
+          "id": "p3-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "奥に住んどるんよ",
+          "en": "I live in the back, dear."
+        },
+        {
+          "id": "p3-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "知らん人がおったら、風呂にも入れん",
+          "en": "With strangers about, I couldn't even take a bath."
+        },
+        {
+          "id": "p3-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "ビーサンの箱ォ!!",
+          "en": "The flip-flop BOX!!"
+        },
+        {
+          "id": "p3-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "片づけが済んでからや",
+          "en": "After the cleanup's done."
+        },
+        {
+          "id": "p3-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "テツさん、九つから伸びてませんね",
+          "en": "Tetsu, you haven't grown an inch since you were nine."
+        },
+        {
+          "id": "p3-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "伸びとるわ!!",
+          "en": "I've growed plenty, y'hear!!"
+        },
+        {
+          "id": "p3-6-3",
+          "panel": 6,
+          "type": "speech",
+          "ja": "方言、戻ってます",
+          "en": "Your accent's back.",
+          "note": "Back home, Tetsu slips into the local Iyo dialect of Ehime."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": {
+        "1": [
+          0.5082,
+          0.0135,
+          0.9797,
+          0.3486
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4956,
+          0.3486
+        ],
+        "3": [
+          0.602,
+          0.3667,
+          0.9797,
+          0.6351
+        ],
+        "4": [
+          0.0241,
+          0.3667,
+          0.5894,
+          0.6351
+        ],
+        "5": [
+          0.4144,
+          0.6532,
+          0.9797,
+          0.9216
+        ],
+        "6": [
+          0.0241,
+          0.6532,
+          0.4018,
+          0.9216
+        ]
+      },
+      "lines": [
+        {
+          "id": "p4-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツ坊やないの!!",
+          "en": "Well, if it isn't Tetsu-bo!!"
+        },
+        {
+          "id": "p4-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "コロッケ三つ、百五十円。平成九年",
+          "en": "Three croquettes, 150 yen. Back in 1997."
+        },
+        {
+          "id": "p4-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "三十年前のツケを、まだ……!!",
+          "en": "She's still holding my tab from thirty years ago...!!",
+          "note": "Small neighborhood shops in Japan often let regulars buy on \"tsuke,\" an informal tab paid later."
+        },
+        {
+          "id": "p4-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "十月の視察のとき、黙ってたわね",
+          "en": "You came for that inspection in October and never said a word."
+        },
+        {
+          "id": "p4-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……顔出したら、これだろ",
+          "en": "...Show my face, and this is what I get."
+        },
+        {
+          "id": "p4-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "あの、閉まってる店は……",
+          "en": "Um, the shops that are closed..."
+        },
+        {
+          "id": "p4-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "あそこは倉庫。隣は、息子が帰るかも",
+          "en": "That one's a storeroom. Next door, the son might come back home."
+        },
+        {
+          "id": "p4-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "あとは、さびて上がらんのよ",
+          "en": "The rest have rusted shut. They won't go up."
+        },
+        {
+          "id": "p4-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "貸す前に、開かない……",
+          "en": "Forget renting them out. They won't even open..."
+        },
+        {
+          "id": "p4-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "みかん、もらいました",
+          "en": "I got a mandarin."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": {
+        "1": [
+          0.4144,
+          0.0135,
+          0.9797,
+          0.282
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4018,
+          0.282
+        ],
+        "3": [
+          0.0241,
+          0.3,
+          0.9797,
+          0.9793
+        ]
+      },
+      "lines": [
+        {
+          "id": "p5-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "毎朝、これや。よっこらせ",
+          "en": "Every mornin', this. Hup... there."
+        },
+        {
+          "id": "p5-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……明るいのう",
+          "en": "...My, it's bright."
+        },
+        {
+          "id": "p5-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……足もとが危ねえだけだ",
+          "en": "...Just didn't want you trippin' in the dark."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": {
+        "1": [
+          0.5272,
+          0.0135,
+          0.9797,
+          0.4964
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.5146,
+          0.2459
+        ],
+        "3": [
+          0.0241,
+          0.264,
+          0.5146,
+          0.4964
+        ],
+        "4": [
+          0.0241,
+          0.5144,
+          0.9797,
+          0.9676
+        ]
+      },
+      "lines": [
+        {
+          "id": "p6-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツ坊。うちのも、上げてくれんか",
+          "en": "Tetsu-bo. Would you get mine up too?"
+        },
+        {
+          "id": "p6-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ほらよ会長、次!!",
+          "en": "There ya go, Chairman. NEXT!!"
+        },
+        {
+          "id": "p6-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "あれまあ。十年ぶりやわ",
+          "en": "Well, I never. First time in ten years."
+        },
+        {
+          "id": "p6-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "おかあさん、あのお店なに？",
+          "en": "Mom, what's that shop?"
+        },
+        {
+          "id": "p6-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "まあ、ぼちぼちよ。開いたら店よ",
+          "en": "Ahh, slow and steady. If it's open, it's a shop.",
+          "note": "\"Bochi bochi\" is a western-Japan phrase meaning \"so-so\" or \"taking it easy,\" the chairman's catchphrase."
+        },
+        {
+          "id": "p6-4-3",
+          "panel": 4,
+          "type": "speech",
+          "ja": "テツさん、油さす係、時給いくらですか",
+          "en": "Tetsu, what's the hourly rate for the guy oiling the shutters?"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": {
+        "1": [
+          0.4144,
+          0.0135,
+          0.9797,
+          0.282
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4018,
+          0.282
+        ],
+        "3": [
+          0.602,
+          0.318,
+          0.9797,
+          0.7207
+        ],
+        "4": [
+          0.0241,
+          0.318,
+          0.5894,
+          0.9207
+        ]
+      },
+      "lines": [
+        {
+          "id": "p7-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "箱つきで、ぜんまいが生きてる。塗りもきれいだ",
+          "en": "Original box, the windup still works, and the paint's clean."
+        },
+        {
+          "id": "p7-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ばあさん、これ宝だぞ",
+          "en": "Granny, this thing's a treasure."
+        },
+        {
+          "id": "p7-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "それ、売ってもらえませんか",
+          "en": "Would you sell that to me?"
+        },
+        {
+          "id": "p7-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "あれまあ。売れた、売れた",
+          "en": "Well, I never. Sold! Sold!"
+        },
+        {
+          "id": "p7-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "テツ坊、お礼や。一割とっとき",
+          "en": "Tetsu-bo, a little thank-you. Keep ten percent."
+        },
+        {
+          "id": "p7-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……これ、金になるな",
+          "en": "...There's money in this."
+        },
+        {
+          "id": "p7-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "戻りましたね、いつもの顔に",
+          "en": "And there's your usual face again."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": {
+        "1": [
+          0.6692,
+          0.0135,
+          0.9797,
+          0.2342
+        ],
+        "2": [
+          0.3473,
+          0.0135,
+          0.6565,
+          0.2342
+        ],
+        "3": [
+          0.0241,
+          0.0135,
+          0.3346,
+          0.2342
+        ],
+        "4": [
+          0.602,
+          0.2523,
+          0.9797,
+          0.6541
+        ],
+        "5": [
+          0.0241,
+          0.2523,
+          0.5894,
+          0.6541
+        ],
+        "6": [
+          0.4144,
+          0.6721,
+          0.9797,
+          0.9405
+        ],
+        "7": [
+          0.0241,
+          0.6721,
+          0.4018,
+          0.9405
+        ]
+      },
+      "lines": [
+        {
+          "id": "p8-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "開け賃はタダだ。売れたら一割",
+          "en": "Opening's free. If it sells, I get ten percent."
+        },
+        {
+          "id": "p8-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "その一割の一割、僕にください",
+          "en": "Then give me ten percent of your ten percent."
+        },
+        {
+          "id": "p8-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "実家の商店街で何を始めてるのよ!!",
+          "en": "What are you starting up in your hometown shopping street!!"
+        },
+        {
+          "id": "p8-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "閉まってるから空き店舗だ",
+          "en": "Shut, it's a vacant storefront."
+        },
+        {
+          "id": "p8-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "開いてりゃ店だ。全部開けりゃゼロ!!",
+          "en": "Open, it's a store. Open 'em ALL and it's ZERO!!"
+        },
+        {
+          "id": "p8-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……数え方の上では、ゼロね",
+          "en": "...By the way they count it, zero. Yes."
+        },
+        {
+          "id": "p8-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "……見張るだけよ。見張るだけ",
+          "en": "...I'm just keeping an eye on things. Just watching."
+        },
+        {
+          "id": "p8-7-1",
+          "panel": 7,
+          "type": "speech",
+          "ja": "レナさんも、いつもの顔です",
+          "en": "Rena's got her usual face too."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": {
+        "1": [
+          0.0241,
+          0.0135,
+          0.9797,
+          0.4667
+        ],
+        "2": [
+          0.5272,
+          0.4847,
+          0.9797,
+          0.9676
+        ],
+        "3": [
+          0.0241,
+          0.4847,
+          0.5146,
+          0.7171
+        ],
+        "4": [
+          0.0241,
+          0.7351,
+          0.5146,
+          0.9676
+        ]
+      },
+      "lines": [
+        {
+          "id": "p9-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "シャッター、あけますゥ!!",
+          "en": "OPENING THE SHUTTERS!!"
+        },
+        {
+          "id": "p9-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "あれまあ。あんた、ええ手つきやねえ",
+          "en": "My, my. You've got a good touch, dear."
+        },
+        {
+          "id": "p9-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……止めに来たのよ、私は",
+          "en": "...I came here to stop him, you know."
+        },
+        {
+          "id": "p9-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "十二軒で、一割が四千二百円です",
+          "en": "Twelve shops, and ten percent comes to 4,200 yen."
+        },
+        {
+          "id": "p9-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "僕の分は四百二十円",
+          "en": "My share is 420."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": {
+        "1": [
+          0.0241,
+          0.0135,
+          0.9797,
+          0.4613
+        ],
+        "2": [
+          0.4144,
+          0.4793,
+          0.9797,
+          0.7477
+        ],
+        "3": [
+          0.0241,
+          0.4793,
+          0.4018,
+          0.7477
+        ],
+        "4": [
+          0.5082,
+          0.7658,
+          0.9797,
+          0.9892
+        ],
+        "5": [
+          0.0241,
+          0.7658,
+          0.4956,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p10-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……声がするのう",
+          "en": "...Hear those voices."
+        },
+        {
+          "id": "p10-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "べ、別に。一割のためだ",
+          "en": "I-it's nothin'. It's for the ten percent."
+        },
+        {
+          "id": "p10-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツさん、耳が赤いです",
+          "en": "Tetsu, your ears are red."
+        },
+        {
+          "id": "p10-1-4",
+          "panel": 1,
+          "type": "caption",
+          "ja": "土曜、夕方。",
+          "en": "Saturday, evening."
+        },
+        {
+          "id": "p10-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "あの、ここ……借りられるんですか",
+          "en": "Um, this place... is it for rent?"
+        },
+        {
+          "id": "p10-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ええ？　知らん人には、貸せん",
+          "en": "Eh? Can't rent to folks I don't know."
+        },
+        {
+          "id": "p10-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "課長に、月曜の案の相談を……留守電ね",
+          "en": "Let me ask the Chief about Monday's proposal... Voicemail."
+        },
+        {
+          "id": "p10-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "歯抜けだと、客が奥まで歩かねえ",
+          "en": "With gaps in the row, customers won't walk all the way down."
+        },
+        {
+          "id": "p10-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "全部開けりゃ、一割が倍だ",
+          "en": "Open 'em all, and the ten percent doubles."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": {
+        "1": [
+          0.602,
+          0.0135,
+          0.9797,
+          0.282
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.5894,
+          0.282
+        ],
+        "3": [
+          0.5082,
+          0.3,
+          0.9797,
+          0.6351
+        ],
+        "4": [
+          0.0241,
+          0.3,
+          0.4956,
+          0.6351
+        ],
+        "5": [
+          0.4144,
+          0.6532,
+          0.9797,
+          0.9216
+        ],
+        "6": [
+          0.0241,
+          0.6532,
+          0.4018,
+          0.9216
+        ]
+      },
+      "lines": [
+        {
+          "id": "p11-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "開けてええ店は、開けたらええよ",
+          "en": "Any shop that's fine to open, go on and open it."
+        },
+        {
+          "id": "p11-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "日曜、朝六時。",
+          "en": "Sunday, 6 a.m."
+        },
+        {
+          "id": "p11-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "開く店は、開けてええ店だ",
+          "en": "If it opens, it's fine to open."
+        },
+        {
+          "id": "p11-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "じいさん、開けるぞ！",
+          "en": "Old man, I'm openin' yours!"
+        },
+        {
+          "id": "p11-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ええ？",
+          "en": "Eh?"
+        },
+        {
+          "id": "p11-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "ええ、って言った!!",
+          "en": "He said \"eh,\" that's a yes!!",
+          "note": "\"Ee\" in the local dialect can mean \"okay,\" but also works as a puzzled \"huh?\""
+        },
+        {
+          "id": "p11-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "今のは聞き返しただけです",
+          "en": "That was \"eh\" as in \"huh?\""
+        },
+        {
+          "id": "p11-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "昨日の十二軒も、ついでに開けとくか",
+          "en": "Might as well reopen yesterday's twelve while I'm at it."
+        },
+        {
+          "id": "p11-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "昨日は、頼まれて開けたんですよ",
+          "en": "Yesterday, people actually asked you to."
+        },
+        {
+          "id": "p11-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "ちっ。ここは、あとだ",
+          "en": "Tch. This one, later."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": {
+        "1": [
+          0.0241,
+          0.0135,
+          0.9797,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p12-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "空き店舗、ゼロだァァ!!",
+          "en": "ZERO VACANT STOREFRONTS!!!"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": {
+        "1": [
+          0.6692,
+          0.0135,
+          0.9797,
+          0.2342
+        ],
+        "2": [
+          0.3473,
+          0.0135,
+          0.6565,
+          0.2342
+        ],
+        "3": [
+          0.0241,
+          0.0135,
+          0.3346,
+          0.2342
+        ],
+        "4": [
+          0.0241,
+          0.2523,
+          0.9797,
+          0.9315
+        ]
+      },
+      "lines": [
+        {
+          "id": "p13-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "すみませーん",
+          "en": "Excuse meee."
+        },
+        {
+          "id": "p13-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "朝八時。",
+          "en": "8 a.m."
+        },
+        {
+          "id": "p13-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "すみませーん",
+          "en": "Excuse meee."
+        },
+        {
+          "id": "p13-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……すみませーん",
+          "en": "...Excuse meee."
+        },
+        {
+          "id": "p13-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "開いてて誰もいない店、十七軒。ホラーです",
+          "en": "Seventeen shops wide open with nobody inside. It's a horror movie."
+        },
+        {
+          "id": "p13-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "持ち主に断ってないの!?",
+          "en": "You didn't ask the owners!?"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": {
+        "1": [
+          0.3511,
+          0.0135,
+          0.9797,
+          0.6838
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.3384,
+          0.3396
+        ],
+        "3": [
+          0.0241,
+          0.3577,
+          0.3384,
+          0.6838
+        ],
+        "4": [
+          0.4144,
+          0.7018,
+          0.9797,
+          0.9703
+        ],
+        "5": [
+          0.0241,
+          0.7018,
+          0.4018,
+          0.9703
+        ]
+      },
+      "lines": [
+        {
+          "id": "p14-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "一枚、半端だな。仕上げ、っと",
+          "en": "One's still half-up. Finishing touch, and..."
+        },
+        {
+          "id": "p14-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "キャアアアア!!",
+          "en": "KYAAAAAH!!"
+        },
+        {
+          "id": "p14-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "店じゃねえ……風呂だ……",
+          "en": "Not a shop... a bath..."
+        },
+        {
+          "id": "p14-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "昨日、おばあさまが言ってたでしょ……",
+          "en": "Your grandmother told us yesterday..."
+        },
+        {
+          "id": "p14-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "僕、何も見てません",
+          "en": "I didn't see anything."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": {
+        "1": [
+          0.6654,
+          0.0135,
+          0.9797,
+          0.3396
+        ],
+        "2": [
+          0.6654,
+          0.3577,
+          0.9797,
+          0.6838
+        ],
+        "3": [
+          0.0241,
+          0.0135,
+          0.6527,
+          0.6838
+        ],
+        "4": [
+          0.4144,
+          0.7018,
+          0.9797,
+          0.9703
+        ],
+        "5": [
+          0.0152,
+          0.7027,
+          0.3929,
+          0.9712
+        ]
+      },
+      "lines": [
+        {
+          "id": "p15-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "だれが開けてええ言うた!!",
+          "en": "Who said you could open 'em!!"
+        },
+        {
+          "id": "p15-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "いや、会長が、ええって……",
+          "en": "But Chairman, you said it was fine..."
+        },
+        {
+          "id": "p15-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "言うたんは、開けて“ええ”店よ",
+          "en": "What I said was shops it's FINE to open."
+        },
+        {
+          "id": "p15-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "開いとるのに誰もおらん店はな",
+          "en": "A shop that's open with nobody in it,"
+        },
+        {
+          "id": "p15-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "閉まっとる店より、寂しいんよ",
+          "en": "that's lonelier than one that's shut."
+        },
+        {
+          "id": "p15-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "店は、立つ人がおって店よ",
+          "en": "A shop's only a shop when somebody's standin' in it."
+        },
+        {
+          "id": "p15-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "じゃあ、おれが十八軒ぶん立つ!!",
+          "en": "Then I'll stand in all eighteen!!"
+        },
+        {
+          "id": "p15-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "まあ、ぼちぼちよ。一人で十八軒は無理よ",
+          "en": "Ahh, slow and steady. One man can't do eighteen."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": {
+        "1": [
+          0.4183,
+          0.0126,
+          0.9835,
+          0.4144
+        ],
+        "2": [
+          0.0253,
+          0.0108,
+          0.403,
+          0.4126
+        ],
+        "3": [
+          0.4144,
+          0.4333,
+          0.9797,
+          0.7018
+        ],
+        "4": [
+          0.0241,
+          0.4333,
+          0.4018,
+          0.7018
+        ],
+        "5": [
+          0.602,
+          0.7198,
+          0.9797,
+          0.9883
+        ],
+        "6": [
+          0.0241,
+          0.7198,
+          0.5894,
+          0.9883
+        ]
+      },
+      "lines": [
+        {
+          "id": "p16-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "開けたもんが、最後まで面倒みい",
+          "en": "You opened 'em, you see 'em through."
+        },
+        {
+          "id": "p16-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "一割は返す。十八軒に謝る。さびは落とす",
+          "en": "Give back the ten percent. Apologize to all eighteen. Scrape off the rust."
+        },
+        {
+          "id": "p16-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "十八枚!?　一枚にしてくれ!!",
+          "en": "Eighteen shutters!? Make it one!!"
+        },
+        {
+          "id": "p16-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "十九枚にするぞ",
+          "en": "Keep talkin' and it's nineteen."
+        },
+        {
+          "id": "p16-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "課長!?　……はい、十八軒です。代わります",
+          "en": "Chief!? ...Yes, eighteen shops. I'll put him on."
+        },
+        {
+          "id": "p16-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "源田くん。あなたの町です。あなたが、一軒ずつ",
+          "en": "Genda. It's your town. You do it, one shop at a time."
+        },
+        {
+          "id": "p16-4-2",
+          "panel": 4,
+          "type": "caption",
+          "ja": "日曜も、盆栽の水やり。",
+          "en": "Watering his bonsai, even on Sunday."
+        },
+        {
+          "id": "p16-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……はい",
+          "en": "...Yes, sir."
+        },
+        {
+          "id": "p16-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "上司の方かね。孫が世話になっとります",
+          "en": "Are you his boss? Thank you for lookin' after my grandson."
+        },
+        {
+          "id": "p16-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "こちらこそ……っ",
+          "en": "N-no, thank YOU...!"
+        },
+        {
+          "id": "p16-6-3",
+          "panel": 6,
+          "type": "speech",
+          "ja": "課長、電話でもお辞儀してますね、たぶん",
+          "en": "The Chief's probably bowing on the phone right now."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "panels": {
+        "1": [
+          0.3511,
+          0.0135,
+          0.9797,
+          0.6838
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.3384,
+          0.3396
+        ],
+        "3": [
+          0.0241,
+          0.3577,
+          0.3384,
+          0.6838
+        ],
+        "4": [
+          0.4144,
+          0.7018,
+          0.9797,
+          0.9703
+        ],
+        "5": [
+          0.0241,
+          0.7018,
+          0.4018,
+          0.9703
+        ]
+      },
+      "lines": [
+        {
+          "id": "p17-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あと十五枚ィィ!!",
+          "en": "FIFTEEN MORE TO GOOO!!"
+        },
+        {
+          "id": "p17-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "勝手に開けて、すんませんでした",
+          "en": "Sorry for openin' up without askin'."
+        },
+        {
+          "id": "p17-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "あれまあ。それは、お礼や",
+          "en": "Well, I never. That's a thank-you gift."
+        },
+        {
+          "id": "p17-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ええ？",
+          "en": "Eh?"
+        },
+        {
+          "id": "p17-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "テツ坊。百五十円と、三十年の利子",
+          "en": "Tetsu-bo. That's 150 yen, plus thirty years' interest."
+        },
+        {
+          "id": "p17-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "利子はな、顔見せんかった年の数や",
+          "en": "The interest is how many years you didn't show your face."
+        },
+        {
+          "id": "p17-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……ちょうど、ゼロじゃねえか",
+          "en": "...So it comes out to zero, then."
+        },
+        {
+          "id": "p17-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "三つ、持っていき。まけとくけん",
+          "en": "Take three. I'll give you a discount."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "panels": {
+        "1": [
+          0.0241,
+          0.0135,
+          0.9797,
+          0.464
+        ],
+        "2": [
+          0.6692,
+          0.482,
+          0.9797,
+          0.7027
+        ],
+        "3": [
+          0.3473,
+          0.482,
+          0.6565,
+          0.7027
+        ],
+        "4": [
+          0.0241,
+          0.482,
+          0.3346,
+          0.7027
+        ],
+        "5": [
+          0.4144,
+          0.7207,
+          0.9797,
+          0.9892
+        ],
+        "6": [
+          0.0241,
+          0.7207,
+          0.4018,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p18-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あの……朝市のない日だけでも",
+          "en": "Um... even just on days there's no morning market,"
+        },
+        {
+          "id": "p18-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "店先を、貸してもらえませんか",
+          "en": "could we borrow your shopfront?"
+        },
+        {
+          "id": "p18-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じいさん。この人ら、おれの連れだ",
+          "en": "Old man. These folks are with me."
+        },
+        {
+          "id": "p18-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "初対面ですけど……",
+          "en": "We only just met, though..."
+        },
+        {
+          "id": "p18-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ええ？",
+          "en": "Eh?"
+        },
+        {
+          "id": "p18-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "連・れ!!",
+          "en": "WITH. ME!!"
+        },
+        {
+          "id": "p18-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "うちは風呂やけん、貸せん",
+          "en": "Mine's a bath. Can't lend it."
+        },
+        {
+          "id": "p18-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "うちの店先を、半分使い",
+          "en": "Use half of my shopfront."
+        },
+        {
+          "id": "p18-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "テツ坊の連れなら、知らん人やない",
+          "en": "If you're with Tetsu-bo, you're no strangers."
+        },
+        {
+          "id": "p18-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "紹介料、取らないんですか",
+          "en": "You're not taking a finder's fee?"
+        },
+        {
+          "id": "p18-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "……取ったら、十九枚目だろ",
+          "en": "...Take one, and that's shutter nineteen."
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "panels": {
+        "1": [
+          0.4144,
+          0.0135,
+          0.9797,
+          0.282
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4018,
+          0.282
+        ],
+        "3": [
+          0.3511,
+          0.318,
+          0.9797,
+          0.9883
+        ],
+        "4": [
+          0.0241,
+          0.318,
+          0.3257,
+          0.5324
+        ],
+        "5": [
+          0.0241,
+          0.5505,
+          0.3257,
+          0.7649
+        ],
+        "6": [
+          0.0241,
+          0.7829,
+          0.2522,
+          0.945
+        ]
+      },
+      "lines": [
+        {
+          "id": "p19-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "でも……半分の商店街が、まだ増えるって",
+          "en": "But... they say even more shopping streets will go half-empty."
+        },
+        {
+          "id": "p19-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "銅山が閉まった年も、言われたんよ",
+          "en": "They said that the year the copper mine closed, too.",
+          "note": "Niihama grew up around the Besshi Copper Mine, which closed in 1973."
+        },
+        {
+          "id": "p19-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "この通りは、もう終わりや、いうて",
+          "en": "\"This street's finished,\" they said."
+        },
+        {
+          "id": "p19-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "五十年たって、まだ言われとる。しぶとかろ",
+          "en": "Fifty years on and they're still sayin' it. We're a stubborn lot."
+        },
+        {
+          "id": "p19-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "さびるんは、動かさんけんよ",
+          "en": "Things rust 'cause nobody moves 'em."
+        },
+        {
+          "id": "p19-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "動かしたら、さびは落ちる",
+          "en": "Move 'em, and the rust comes off."
+        },
+        {
+          "id": "p19-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "油さしたの、おれだぞ!!",
+          "en": "I'M the one who oiled 'em!!"
+        },
+        {
+          "id": "p19-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "日当は別です",
+          "en": "The daily allowance is separate."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "panels": {
+        "1": [
+          0.5082,
+          0.0135,
+          0.9797,
+          0.2369
+        ],
+        "2": [
+          0.0241,
+          0.0135,
+          0.4956,
+          0.2369
+        ],
+        "3": [
+          0.4195,
+          0.255,
+          0.9848,
+          0.5234
+        ],
+        "4": [
+          0.0241,
+          0.255,
+          0.4018,
+          0.5234
+        ],
+        "5": [
+          0.0241,
+          0.5414,
+          0.9797,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p20-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ばあちゃん、約束のビーサン!!",
+          "en": "Grandma, the flip-flops you promised!!"
+        },
+        {
+          "id": "p20-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "すきなだけ、持っていけ",
+          "en": "Take as many as you like."
+        },
+        {
+          "id": "p20-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……ん？",
+          "en": "...Hm?"
+        },
+        {
+          "id": "p20-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "これも……これも……",
+          "en": "This one... and this one..."
+        },
+        {
+          "id": "p20-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "右は見本に出しとったけん",
+          "en": "The rights were all out front as samples."
+        },
+        {
+          "id": "p20-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "十八軒には、もう配っといた。詫びや",
+          "en": "I already gave 'em to the eighteen shops. To say sorry."
+        },
+        {
+          "id": "p20-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "左、一生分ンン!!",
+          "en": "A LIFETIME OF LEFTS!!"
+        },
+        {
+          "id": "p20-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "風呂場には、ちょうどええ",
+          "en": "Just right for the bath."
+        },
+        {
+          "id": "p20-5-3",
+          "panel": 5,
+          "type": "speech",
+          "ja": "また開けに来い、テツ坊",
+          "en": "Come back and open up again, Tetsu-bo."
+        }
+      ]
+    }
+  ]
+}
