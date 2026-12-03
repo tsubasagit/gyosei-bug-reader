@@ -6,7 +6,15 @@
     <atom:link href="https://tsubasagit.github.io/gyosei-bug-reader/feed.xml" rel="self" type="application/rss+xml"/>
     <description>梨ヶ坂市役所の地下にある「特務トレンド係」を舞台にした、1話完結のギャグ漫画。金とサボりのために制度と技術を一夜漬けで覚える源田テツが、力技で市民の困りごとを片づけてしまう。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>第30話「そのコマ、ちょっと貸せ」</title>
+      <link>https://tsubasagit.github.io/gyosei-bug-reader/ep/30/</link>
+      <guid isPermaLink="true">https://tsubasagit.github.io/gyosei-bug-reader/ep/30/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <description>～コマ割り（パネル・レイアウト）～ AIへの指示を書いて漫画を作るショータ。のぞきこんだテツが「これ、誰の話？」。大きくするコマには理由がある――はずが、テツは豪徳寺を猫にした絵ばかり描き込み、とうとう本物のコマ枠までつかんで広げはじめる。</description>
+      <enclosure url="https://tsubasagit.github.io/gyosei-bug-reader/ep/30/thumb.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>第29話「シャッター、あけます」</title>
       <link>https://tsubasagit.github.io/gyosei-bug-reader/ep/29/</link>

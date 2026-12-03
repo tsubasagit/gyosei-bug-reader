@@ -1,26 +1,15 @@
 {
   "_説明": "再訪の仕掛けの設定。次回予告と、新しい話のお知らせ先（X）。日付は空でもよい（空なら「近日公開」と出す）。英語表示用の題名は title_en",
   "next": {
-    "number": 30,
-    "title": "いっせーのせ、デュエル",
-    "date": "2026-12-03"
+    "number": 31,
+    "title": "答弁、なんとかなれーッ",
+    "date": "2026-12-07"
   },
   "x": {
     "url": "https://x.com/tsubasatwi",
     "handle": "@tsubasatwi"
   },
   "schedule": [
-    {
-      "number": 30,
-      "title": "いっせーのせ、デュエル",
-      "subtitle": "商標法（フェイク・レア）",
-      "date": "2026-12-03",
-      "genres": [
-        "子ども・教育",
-        "商店街・産業"
-      ],
-      "cover": "assets/upcoming/30.webp"
-    },
     {
       "number": 31,
       "title": "答弁、なんとかなれーッ",
@@ -30,7 +19,8 @@
         "市役所の働き方",
         "時事",
         "豪徳寺回"
-      ]
+      ],
+      "cover": "assets/upcoming/31.webp"
     },
     {
       "number": 32,
@@ -42,6 +32,14 @@
         "窓口・手続き"
       ],
       "cover": "assets/upcoming/32.webp"
+    },
+    {
+      "number": 33,
+      "title": "副業、許可ください",
+      "subtitle": "兼業許可（サイド・ハッスル）",
+      "date": "2026-12-14",
+      "genres": [],
+      "cover": "assets/upcoming/33.webp"
     }
   ]
 }

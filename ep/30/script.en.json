@@ -1,0 +1,915 @@
+{
+  "episode": "30",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p1-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "自然な表情……説明的な台詞を避けて……",
+          "en": "Natural expressions... avoid expository dialogue..."
+        },
+        {
+          "id": "p1-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "説明を減らす説明が長いな",
+          "en": "Long explanation for cutting explanations."
+        },
+        {
+          "id": "p1-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "絵は出るんです。でも漫画にすると、なんか……",
+          "en": "The pictures come out fine. But once I make it a manga, it's just... off."
+        },
+        {
+          "id": "p1-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これ、誰の話？",
+          "en": "Whose story is this?"
+        },
+        {
+          "id": "p1-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツさんの話です",
+          "en": "Yours, Tetsu."
+        },
+        {
+          "id": "p1-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じゃ、面白くなるだろ",
+          "en": "Then it's gonna be good."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p2-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "A「流れを均等に見せる」",
+          "en": "A: \"Show the flow evenly\""
+        },
+        {
+          "id": "p2-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おっと",
+          "en": "Whoa."
+        },
+        {
+          "id": "p2-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あっ",
+          "en": "Oh!"
+        },
+        {
+          "id": "p2-1-4",
+          "panel": 1,
+          "type": "caption",
+          "ja": "B「受け止める瞬間を強調」",
+          "en": "B: \"Play up the moment of the catch\""
+        },
+        {
+          "id": "p2-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おっと",
+          "en": "Whoa."
+        },
+        {
+          "id": "p2-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あっ",
+          "en": "Oh!"
+        },
+        {
+          "id": "p2-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "こっちは、受け止めるところを大きく取った。ここを見せたいからな",
+          "en": "This one gives the catch a big panel. 'Cause that's what I wanna show."
+        },
+        {
+          "id": "p2-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "大きくする場所に、理由があるんですね",
+          "en": "So there's a reason for what gets drawn big."
+        },
+        {
+          "id": "p2-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "俺の顔なら、全部大きくていいけどな",
+          "en": "Though my face can be big in every panel."
+        },
+        {
+          "id": "p2-1-10",
+          "panel": 1,
+          "type": "speech",
+          "ja": "理由になってません",
+          "en": "That's not a reason."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p3-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "ショータの原稿",
+          "en": "Shota's Draft"
+        },
+        {
+          "id": "p3-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事中に何してるの？",
+          "en": "What are you doing on the clock?"
+        },
+        {
+          "id": "p3-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "豪徳寺さんを猫にした絵を描いてる。",
+          "en": "Drawing Gotokuji as a cat."
+        },
+        {
+          "id": "p3-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して。",
+          "en": "Do your job."
+        },
+        {
+          "id": "p3-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "見せる前に、全部しゃべってるな。",
+          "en": "They're saying everything before you show it."
+        },
+        {
+          "id": "p3-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じゃあ、この台詞を消せば……",
+          "en": "So if I cut this line..."
+        },
+        {
+          "id": "p3-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "その前に。俺なら何する？",
+          "en": "Hold on. What would I actually do?"
+        },
+        {
+          "id": "p3-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツ。",
+          "en": "Tetsu."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p4-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今ちょっと手が離せない",
+          "en": "Kinda busy right now!"
+        },
+        {
+          "id": "p4-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "隠しても、猫が見えてますよ。",
+          "en": "I can still see the cat, you know."
+        },
+        {
+          "id": "p4-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これ、確認お願い",
+          "en": "Check this for me, please."
+        },
+        {
+          "id": "p4-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今のとこ、描けばいいんだよ",
+          "en": "Just draw what just happened!"
+        },
+        {
+          "id": "p4-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今のとこは、直してほしいんだけど",
+          "en": "What I need is for you to fix what's right here."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p5-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "先に六等分とか、決めないんですか？",
+          "en": "Don't you decide the layout first? Like six equal panels?",
+          "note": "Before drawing, manga artists often split a page into a fixed panel layout, such as six equal panels."
+        },
+        {
+          "id": "p5-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "何するか決まってからでいいだろ",
+          "en": "That can wait till I know what's happening."
+        },
+        {
+          "id": "p5-1-4",
+          "panel": 1,
+          "type": "caption",
+          "ja": "修正版",
+          "en": "Revised"
+        },
+        {
+          "id": "p5-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツ",
+          "en": "Tetsu."
+        },
+        {
+          "id": "p5-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今ちょっと——",
+          "en": "Kinda busy—"
+        },
+        {
+          "id": "p5-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して。",
+          "en": "Do your job."
+        },
+        {
+          "id": "p5-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……似てる。",
+          "en": "...That's her."
+        },
+        {
+          "id": "p5-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "だろ。",
+          "en": "Right?"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p6-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "もうちょい大きくてもいいな",
+          "en": "Could go a little bigger."
+        },
+        {
+          "id": "p6-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "レナさんが入りません。",
+          "en": "Rena doesn't fit."
+        },
+        {
+          "id": "p6-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して",
+          "en": "Do your job."
+        },
+        {
+          "id": "p6-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "声だけでわかるだろ",
+          "en": "Her voice is enough."
+        },
+        {
+          "id": "p6-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツ",
+          "en": "Tetsu."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p7-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "レナにも、ひとコマ返すか",
+          "en": "Fine, I'll give Rena her panel back."
+        },
+        {
+          "id": "p7-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あっ、もう直った。",
+          "en": "Whoa, it's fixed already."
+        },
+        {
+          "id": "p7-1-4",
+          "panel": 1,
+          "type": "caption",
+          "ja": "修正前",
+          "en": "Before"
+        },
+        {
+          "id": "p7-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して",
+          "en": "Do your job."
+        },
+        {
+          "id": "p7-1-6",
+          "panel": 1,
+          "type": "caption",
+          "ja": "修正後",
+          "en": "After"
+        },
+        {
+          "id": "p7-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して",
+          "en": "Do your job."
+        },
+        {
+          "id": "p7-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "怒られるのは変えないんですね",
+          "en": "But she's still yelling at you."
+        },
+        {
+          "id": "p7-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "そこ変えると、レナじゃないだろ",
+          "en": "Change that and she's not Rena."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p8-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "前から、絵は描いてたんですか？",
+          "en": "Have you always drawn?"
+        },
+        {
+          "id": "p8-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "昔の漫画、よくまねたんだよ。",
+          "en": "I used to copy old manga a lot."
+        },
+        {
+          "id": "p8-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "スラムダンクとか、ドラゴンボールとか。",
+          "en": "Slam Dunk, Dragon Ball, stuff like that."
+        },
+        {
+          "id": "p8-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ちょっと待て。この手、変だ。",
+          "en": "Hang on. This hand looks off."
+        },
+        {
+          "id": "p8-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これも。",
+          "en": "This one too."
+        },
+        {
+          "id": "p8-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "帰るぞ。",
+          "en": "Let's go home."
+        },
+        {
+          "id": "p8-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここだけ。",
+          "en": "Just this bit."
+        },
+        {
+          "id": "p8-1-8",
+          "panel": 1,
+          "type": "caption",
+          "ja": "現在",
+          "en": "Now"
+        },
+        {
+          "id": "p8-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここだけ。",
+          "en": "Just this bit."
+        },
+        {
+          "id": "p8-1-10",
+          "panel": 1,
+          "type": "caption",
+          "ja": "ハンターハンターなんて、まだ連載してるしな。",
+          "en": "Hunter x Hunter's still running, even.",
+          "note": "Hunter x Hunter has been serialized since 1998, famous for its long hiatuses."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p9-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "『火の鳥』は、別々の話を横四段で進めたりする。",
+          "en": "Phoenix (Hi no Tori) sometimes runs separate stories side by side in four horizontal strips."
+        },
+        {
+          "id": "p9-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "絵だけまねしても、同じにはならないんだよな。",
+          "en": "Copy just the art, and it never comes out the same."
+        },
+        {
+          "id": "p9-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "読み方まで考えてるんだ。",
+          "en": "He even thought about how you read it."
+        },
+        {
+          "id": "p9-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じゃあ、この五分で何が進んだか見せて。",
+          "en": "Then show me what got done in these five minutes."
+        },
+        {
+          "id": "p9-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おう",
+          "en": "Sure."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p10-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "同じ数分間",
+          "en": "The Same Few Minutes"
+        },
+        {
+          "id": "p10-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "こうすると、止まってる仕事がわかりますね。",
+          "en": "Laid out like this, you can see whose work is stuck."
+        },
+        {
+          "id": "p10-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "進んでるだろ。肉球",
+          "en": "It's moving! Paw pads."
+        },
+        {
+          "id": "p10-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "止めてるの、私の仕事",
+          "en": "What you're holding up is MY work."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p11-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "元の案も残せます。すぐ戻せますよ。",
+          "en": "You can keep the old version, too. Undo anytime."
+        },
+        {
+          "id": "p11-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "恵まれてるよ、今は。",
+          "en": "Kids today have it easy."
+        },
+        {
+          "id": "p11-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じゃ、これと、これも比べるか。",
+          "en": "Then let's compare this one, and this one too."
+        },
+        {
+          "id": "p11-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "終われなくなってる",
+          "en": "Now it'll never end."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p12-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……猫だけ、すごく描き込みましたね",
+          "en": "...You really went to town on just the cat."
+        },
+        {
+          "id": "p12-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して",
+          "en": "Do your job."
+        },
+        {
+          "id": "p12-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここだけ、目が止まります",
+          "en": "My eyes stop right here."
+        },
+        {
+          "id": "p12-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "毛並みまで見てくれ",
+          "en": "Look at the fur!"
+        },
+        {
+          "id": "p12-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "それなら、絵を一枚貼れば？",
+          "en": "Then why not just post one picture?"
+        },
+        {
+          "id": "p12-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……",
+          "en": "..."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p13-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……この毛、結構かかったんだぞ",
+          "en": "...That fur took me forever, y'know."
+        },
+        {
+          "id": "p13-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事して",
+          "en": "Do your job."
+        },
+        {
+          "id": "p13-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "こっちの方が、最後まで読めます",
+          "en": "This way, you actually read to the end."
+        },
+        {
+          "id": "p13-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……うるさいな",
+          "en": "...Shut up."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p14-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これでできました。",
+          "en": "There. Done."
+        },
+        {
+          "id": "p14-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "でも、この耳の線、見えなくなるな……。",
+          "en": "But then you can't see the line of this ear..."
+        },
+        {
+          "id": "p14-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ほら。ここだけ見て。",
+          "en": "Here. Just look at this."
+        },
+        {
+          "id": "p14-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今度はこっちを広げた！",
+          "en": "Now he's widening his own panel!"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p15-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここの折れ方がさ。普通の猫だと、こうならないんだよ",
+          "en": "It's how it folds right here. A normal cat's ear doesn't do this."
+        },
+        {
+          "id": "p15-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "絵より、テツさんの説明が場所取ってます！",
+          "en": "Your explanation's taking up more room than the drawing!"
+        },
+        {
+          "id": "p15-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "そういうことできるなら、仕事のことも覚えればいいのに",
+          "en": "If you can do that, you could learn your actual job too."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p16-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "でさ、その画材屋の親父が——",
+          "en": "So anyway, the old guy at the art supply shop—"
+        },
+        {
+          "id": "p16-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "その話、",
+          "en": "That story..."
+        },
+        {
+          "id": "p16-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "長くなりそうね。",
+          "en": "...sounds like a long one."
+        },
+        {
+          "id": "p16-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "いや、これは…",
+          "en": "No, wait, this is..."
+        },
+        {
+          "id": "p16-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "本日は閉店です",
+          "en": "We're closed for today."
+        },
+        {
+          "id": "p16-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "まだ話の途中——",
+          "en": "I'm not done talking—"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p17-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "俺のコマは!?",
+          "en": "What about MY panel!?"
+        },
+        {
+          "id": "p17-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "おわり",
+          "en": "The End"
+        }
+      ]
+    }
+  ]
+}

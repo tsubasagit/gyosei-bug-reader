@@ -4766,6 +4766,128 @@
         "niconico": "https://manga.nicovideo.jp/watch/mg1181538",
         "pixiv": "https://www.pixiv.net/artworks/152663675"
       }
+    },
+    {
+      "id": "30",
+      "number": 30,
+      "title": "そのコマ、ちょっと貸せ",
+      "subtitle": "コマ割り（パネル・レイアウト）",
+      "summary": "AIへの指示を書いて漫画を作るショータ。のぞきこんだテツが「これ、誰の話？」。大きくするコマには理由がある――はずが、テツは豪徳寺を猫にした絵ばかり描き込み、とうとう本物のコマ枠までつかんで広げはじめる。",
+      "published": "2026-12-03",
+      "tags": [
+        "コマ割り",
+        "漫画の描き方",
+        "ネーム",
+        "猫",
+        "メタ漫画",
+        "漫画あるある"
+      ],
+      "title_en": "Lend Me That Panel",
+      "subtitle_en": "Panel Layout",
+      "summary_en": "Shota is making a manga by writing prompts for an AI. Tetsu leans over: \"Whose story is this?\" Every big panel needs a reason, he says -- then pours all his effort into a cat version of Chief Gotokuji, and finally grabs the real panel border and starts pushing it wider.",
+      "pages": [
+        "p00.webp",
+        "p01.webp",
+        "p02.webp",
+        "p03.webp",
+        "p04.webp",
+        "p05.webp",
+        "p06.webp",
+        "p07.webp",
+        "p08.webp",
+        "p09.webp",
+        "p10.webp",
+        "p11.webp",
+        "p12.webp",
+        "p13.webp",
+        "p14.webp",
+        "p15.webp",
+        "p16.webp",
+        "p17.webp"
+      ],
+      "sizes": [
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ]
+      ],
+      "hasCover": true,
+      "crop": null,
+      "genres": [
+        "市役所の働き方"
+      ],
+      "links": {
+        "niconico": "https://manga.nicovideo.jp/watch/mg1183217",
+        "pixiv": "https://www.pixiv.net/artworks/152781013"
+      }
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",
