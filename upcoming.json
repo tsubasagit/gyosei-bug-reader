@@ -1,27 +1,15 @@
 {
   "_説明": "再訪の仕掛けの設定。次回予告と、新しい話のお知らせ先（X）。日付は空でもよい（空なら「近日公開」と出す）。英語表示用の題名は title_en",
   "next": {
-    "number": 31,
-    "title": "答弁、なんとかなれーッ",
-    "date": "2026-12-07"
+    "number": 32,
+    "title": "大放出！粗大ごみ",
+    "date": "2026-12-10"
   },
   "x": {
     "url": "https://x.com/tsubasatwi",
     "handle": "@tsubasatwi"
   },
   "schedule": [
-    {
-      "number": 31,
-      "title": "答弁、なんとかなれーッ",
-      "subtitle": "",
-      "date": "2026-12-07",
-      "genres": [
-        "市役所の働き方",
-        "時事",
-        "豪徳寺回"
-      ],
-      "cover": "assets/upcoming/31.webp"
-    },
     {
       "number": 32,
       "title": "大放出！粗大ごみ",
@@ -40,6 +28,18 @@
       "date": "2026-12-14",
       "genres": [],
       "cover": "assets/upcoming/33.webp"
+    },
+    {
+      "number": 34,
+      "title": "婚姻届、売ります",
+      "subtitle": "ご当地婚姻届（ラブ・フォーム）",
+      "date": "2026-12-21",
+      "genres": [
+        "窓口・手続き",
+        "地域・まちおこし",
+        "時事",
+        "レナ回"
+      ]
     }
   ]
 }

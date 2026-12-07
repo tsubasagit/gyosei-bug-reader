@@ -4888,6 +4888,154 @@
         "niconico": "https://manga.nicovideo.jp/watch/mg1183217",
         "pixiv": "https://www.pixiv.net/artworks/152781013"
       }
+    },
+    {
+      "id": "31",
+      "number": 31,
+      "title": "答弁、なんとかなれーッ",
+      "subtitle": "議会答弁（ワンライン・アンサー）",
+      "summary": "答弁が長すぎる市長が、地下の係室に「短い動画を」と頼みに来た。テツが押し間違えて投稿したNGは、再生数二十倍。「再生された分だけ伝わった」――次の議会の答弁を、テツは一行で書いた。",
+      "published": "2026-12-07",
+      "tags": [
+        "議会答弁",
+        "一般質問",
+        "市議会",
+        "市長",
+        "ショート動画",
+        "再生数"
+      ],
+      "title_en": "Answer: It'll Work Out Somehow!",
+      "subtitle_en": "The One-Line Answer",
+      "summary_en": "The mayor, whose answers in council run far too long, comes down to the basement section asking for a short video. Tetsu posts an outtake by mistake -- and it gets twenty times the views. \"If they watched it, they got it,\" he decides, and writes the mayor's next council answer in a single line.",
+      "explain": {
+        "points": [
+          "再生数は「見られた」数で、「伝わった」数ではありません。短くて受けることと、中身が伝わることは別です。",
+          "議会の答弁は、質問した議員だけでなく、その向こうにいる市民への約束です。",
+          "まだ決まっていないことでも、「何が決まっていないか」「いつ報告するか」を言えば伝わります。",
+          "多くの議会の一般質問は通告制で、議員は質問の要旨を前もって知らせておきます。",
+          "梨ヶ坂市議会、市民会館の休館・修繕費三億円・県への補助申請、梅津議員は、作中だけの架空の設定です。"
+        ],
+        "sources": []
+      },
+      "pages": [
+        "p00.webp",
+        "p01.webp",
+        "p02.webp",
+        "p03.webp",
+        "p04.webp",
+        "p05.webp",
+        "p06.webp",
+        "p07.webp",
+        "p08.webp",
+        "p09.webp",
+        "p10.webp",
+        "p11.webp",
+        "p12.webp",
+        "p13.webp",
+        "p14.webp",
+        "p15.webp",
+        "p16.webp",
+        "p17.webp",
+        "p18.webp",
+        "p19.webp"
+      ],
+      "sizes": [
+        [
+          1545,
+          2246
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ]
+      ],
+      "hasCover": true,
+      "crop": {
+        "scale": 2.0,
+        "box": [
+          16,
+          16,
+          1572,
+          2230
+        ]
+      },
+      "genres": [
+        "市役所の働き方",
+        "時事",
+        "豪徳寺回"
+      ]
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",

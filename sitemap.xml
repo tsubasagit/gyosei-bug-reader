@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tsubasagit.github.io/gyosei-bug-reader/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tsubasagit.github.io/gyosei-bug-reader/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tsubasagit.github.io/gyosei-bug-reader/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tsubasagit.github.io/gyosei-bug-reader/"/>
   </url>
   <url>
     <loc>https://tsubasagit.github.io/gyosei-bug-reader/en/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tsubasagit.github.io/gyosei-bug-reader/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tsubasagit.github.io/gyosei-bug-reader/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tsubasagit.github.io/gyosei-bug-reader/"/>
@@ -447,6 +447,20 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://tsubasagit.github.io/gyosei-bug-reader/ep/30/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tsubasagit.github.io/gyosei-bug-reader/en/ep/30/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tsubasagit.github.io/gyosei-bug-reader/ep/30/"/>
+  </url>
+  <url>
+    <loc>https://tsubasagit.github.io/gyosei-bug-reader/ep/31/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsubasagit.github.io/gyosei-bug-reader/ep/31/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsubasagit.github.io/gyosei-bug-reader/en/ep/31/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tsubasagit.github.io/gyosei-bug-reader/ep/31/"/>
+  </url>
+  <url>
+    <loc>https://tsubasagit.github.io/gyosei-bug-reader/en/ep/31/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsubasagit.github.io/gyosei-bug-reader/ep/31/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsubasagit.github.io/gyosei-bug-reader/en/ep/31/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tsubasagit.github.io/gyosei-bug-reader/ep/31/"/>
   </url>
   <url>
     <loc>https://tsubasagit.github.io/gyosei-bug-reader/yomikiri/tokei/</loc>

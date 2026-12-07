@@ -1,0 +1,1588 @@
+{
+  "episode": "31",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4625
+        ],
+        "2": [
+          0.4113,
+          0.4806,
+          0.9846,
+          0.7498
+        ],
+        "3": [
+          0.0154,
+          0.4806,
+          0.3985,
+          0.7498
+        ],
+        "4": [
+          0.6697,
+          0.7678,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.3432,
+          0.7678,
+          0.6568,
+          0.9892
+        ],
+        "6": [
+          0.0154,
+          0.7678,
+          0.3303,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p1-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "十一月。梨ヶ坂市役所・地下、特務トレンド係。",
+          "en": "November. Nashigasaka City Hall, basement: the Special Trends Section."
+        },
+        {
+          "id": "p1-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "市民会館は、いつ再開しますか",
+          "en": "When will the civic hall reopen?"
+        },
+        {
+          "id": "p1-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "関係各所と連携し、諸課題を総合的に……",
+          "en": "In cooperation with all relevant parties, we are comprehensively addressing the various issues..."
+        },
+        {
+          "id": "p1-2-3",
+          "panel": 2,
+          "type": "speech",
+          "ja": "引き続き、適切に対応してまいります",
+          "en": "We will continue to respond appropriately."
+        },
+        {
+          "id": "p1-3-1",
+          "panel": 3,
+          "type": "caption",
+          "ja": "仕事は、議会の録画を短く切ること。",
+          "en": "Our job: cutting council recordings down to size."
+        },
+        {
+          "id": "p1-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "長ぇ。要点だけ残したぜ!!",
+          "en": "Way too long. I kept just the key point!!"
+        },
+        {
+          "id": "p1-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "最後の二文字だけですね",
+          "en": "You kept the last two syllables."
+        },
+        {
+          "id": "p1-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "答弁を消すな!!",
+          "en": "Don't delete the answer!!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": {
+        "1": [
+          0.5257,
+          0.0108,
+          0.9846,
+          0.495
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.5129,
+          0.2439
+        ],
+        "3": [
+          0.0154,
+          0.262,
+          0.5129,
+          0.495
+        ],
+        "4": [
+          0.0154,
+          0.5131,
+          0.9846,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p2-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "やあ",
+          "en": "Hello there."
+        },
+        {
+          "id": "p2-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "し、市長!?",
+          "en": "M-Mr. Mayor!?"
+        },
+        {
+          "id": "p2-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "市長。地下まで、ようこそ",
+          "en": "Mayor. Welcome to the basement."
+        },
+        {
+          "id": "p2-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……私の答弁、長いかね",
+          "en": "...Are my answers too long?"
+        },
+        {
+          "id": "p2-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "い、いや、あの、これはですね",
+          "en": "N-no, um, this is just..."
+        },
+        {
+          "id": "p2-4-3",
+          "panel": 4,
+          "type": "speech",
+          "ja": "要点を、その、ぎゅっと",
+          "en": "Squeezing out the, uh, key points."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.4137
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.4137
+        ],
+        "3": [
+          0.4113,
+          0.4318,
+          0.9846,
+          0.701
+        ],
+        "4": [
+          0.0154,
+          0.4318,
+          0.3985,
+          0.701
+        ],
+        "5": [
+          0.4113,
+          0.7191,
+          0.9846,
+          0.9883
+        ],
+        "6": [
+          0.0154,
+          0.7191,
+          0.3985,
+          0.9883
+        ]
+      },
+      "lines": [
+        {
+          "id": "p3-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "市民会館の修繕費が、三億円足りなくてね",
+          "en": "We're three hundred million yen short for the civic hall repairs."
+        },
+        {
+          "id": "p3-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "決まってないことは、長く言うしかないんだ",
+          "en": "When nothing's decided, all you can do is talk at length."
+        },
+        {
+          "id": "p3-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "短くするなら、中身が要ります",
+          "en": "If you want it short, you need something to say."
+        },
+        {
+          "id": "p3-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "一度でいいから、『分かった』と言われたい",
+          "en": "Just once, I'd like someone to tell me, \"I understand.\""
+        },
+        {
+          "id": "p3-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "中身、ないんですね",
+          "en": "So there's nothing to say."
+        },
+        {
+          "id": "p3-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "短い動画を、頼めんかね",
+          "en": "Could you make me a short video?"
+        },
+        {
+          "id": "p3-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "広報誌に、担当の名前も載せよう",
+          "en": "We'll put the name of whoever's in charge in the city newsletter."
+        },
+        {
+          "id": "p3-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "おれの名前が、広報誌に!!",
+          "en": "My name, in the newsletter!!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5064,
+          0.4833,
+          0.9846,
+          0.9874
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.4936,
+          0.9874
+        ]
+      },
+      "lines": [
+        {
+          "id": "p4-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "雨予報を吹っ飛ばす一言、お願いします!!",
+          "en": "One line to blow away the rain forecast, please!!"
+        },
+        {
+          "id": "p4-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "この板、日当に入ります？",
+          "en": "Does holding this sign count toward my daily pay?"
+        },
+        {
+          "id": "p4-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――三日後。市役所前の広場。",
+          "en": "--Three days later. The plaza in front of City Hall."
+        },
+        {
+          "id": "p4-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "な、なんとか……なれー",
+          "en": "It'll... w-work out... somehow."
+        },
+        {
+          "id": "p4-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "照れを捨ててください!!",
+          "en": "Lose the shyness!!"
+        },
+        {
+          "id": "p4-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "NG、もう十二本目よ",
+          "en": "That's the twelfth outtake already."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.1414,
+          0.0289,
+          0.3985,
+          0.2096
+        ],
+        "3": [
+          0.0154,
+          0.2981,
+          0.9846,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p5-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "NGは、NG集にして……",
+          "en": "The outtakes go in a blooper reel..."
+        },
+        {
+          "id": "p5-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "あ",
+          "en": "Oh."
+        },
+        {
+          "id": "p5-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "に、二十倍!!",
+          "en": "T-twenty times the views!!"
+        },
+        {
+          "id": "p5-3-2",
+          "panel": 3,
+          "type": "caption",
+          "ja": "――次の朝。",
+          "en": "--The next morning."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": {
+        "1": [
+          0.6697,
+          0.0108,
+          0.9846,
+          0.2322
+        ],
+        "2": [
+          0.3432,
+          0.0108,
+          0.6568,
+          0.2322
+        ],
+        "3": [
+          0.0154,
+          0.0108,
+          0.3303,
+          0.2322
+        ],
+        "4": [
+          0.0154,
+          0.2502,
+          0.9846,
+          0.7019
+        ],
+        "5": [
+          0.4113,
+          0.72,
+          0.9846,
+          0.9892
+        ],
+        "6": [
+          0.0154,
+          0.72,
+          0.3985,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p6-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "「なんとかなれー」とは？",
+          "en": "\"It'll work out somehow\"?",
+          "note": "\"Nantoka nare\" (\"let it work out somehow\") is treated in the story as a nominee for this year's buzzword award."
+        },
+        {
+          "id": "p6-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今年の流行語大賞の候補です",
+          "en": "It's nominated for this year's buzzword of the year."
+        },
+        {
+          "id": "p6-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……保存しちゃった",
+          "en": "...I saved it."
+        },
+        {
+          "id": "p6-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "やあ!! 君の実績だよ!!",
+          "en": "Hello there!! This is your achievement!!"
+        },
+        {
+          "id": "p6-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "へへ……市長の右腕ッス",
+          "en": "Heh... I'm the mayor's right-hand man."
+        },
+        {
+          "id": "p6-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……失敗した一本が、伸びてるのよ",
+          "en": "...The one that failed is the one taking off."
+        },
+        {
+          "id": "p6-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "失敗も、実力のうちッス",
+          "en": "Failing is part of talent too."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.6251
+        ],
+        "5": [
+          0.0154,
+          0.6432,
+          0.3342,
+          0.9702
+        ]
+      },
+      "lines": [
+        {
+          "id": "p7-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "まつり、中止よ",
+          "en": "The festival's canceled."
+        },
+        {
+          "id": "p7-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――日曜日。",
+          "en": "--Sunday."
+        },
+        {
+          "id": "p7-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "お客さん、ゼロです",
+          "en": "Zero visitors."
+        },
+        {
+          "id": "p7-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "再生数は、晴れてるッスよ!!",
+          "en": "The view count's still sunny, though!!"
+        },
+        {
+          "id": "p7-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……そういう問題？",
+          "en": "...Is that the point?"
+        },
+        {
+          "id": "p7-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "再生された分だけ、伝わったんだよ!!",
+          "en": "If they watched it, they got it!!"
+        },
+        {
+          "id": "p7-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……嫌な予感",
+          "en": "...I have a bad feeling about this."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.692
+        ],
+        "2": [
+          0.4113,
+          0.71,
+          0.9846,
+          0.9792
+        ],
+        "3": [
+          0.0154,
+          0.71,
+          0.3985,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p8-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "次の議会の答弁、全部これでいきましょう!!",
+          "en": "Let's do every answer at the next council session like this!!"
+        },
+        {
+          "id": "p8-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "三秒なら、全員最後まで聞きます!!",
+          "en": "Three seconds, and everyone listens to the end!!"
+        },
+        {
+          "id": "p8-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――月曜。地下。",
+          "en": "--Monday. The basement."
+        },
+        {
+          "id": "p8-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "二十倍の人に、分かってもらえたのか……",
+          "en": "Twenty times as many people understood me..."
+        },
+        {
+          "id": "p8-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "原稿は、君に頼もう",
+          "en": "I'll leave the script to you."
+        },
+        {
+          "id": "p8-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……そうかしら",
+          "en": "...I wonder."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": {
+        "1": [
+          0.6697,
+          0.0108,
+          0.9846,
+          0.2322
+        ],
+        "2": [
+          0.3432,
+          0.0108,
+          0.6568,
+          0.2322
+        ],
+        "3": [
+          0.0154,
+          0.0108,
+          0.3303,
+          0.2322
+        ],
+        "4": [
+          0.4113,
+          0.2502,
+          0.9846,
+          0.5194
+        ],
+        "5": [
+          0.0154,
+          0.2502,
+          0.3985,
+          0.5194
+        ],
+        "6": [
+          0.0154,
+          0.5375,
+          0.9846,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p9-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "うちの説明も、短くしたくて",
+          "en": "We'd like our explanations shorter too."
+        },
+        {
+          "id": "p9-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "窓口の案内も、三秒で",
+          "en": "The service counter guidance, in three seconds."
+        },
+        {
+          "id": "p9-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "うちも!!",
+          "en": "Us too!!"
+        },
+        {
+          "id": "p9-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "全部、三文字にしてやる!!",
+          "en": "I'll cut everything down to three words!!"
+        },
+        {
+          "id": "p9-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "字幕、一本百円で",
+          "en": "Subtitles, a hundred yen apiece."
+        },
+        {
+          "id": "p9-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "マイナンバーカード、いつ受け取れます？",
+          "en": "When can I pick up my My Number card?"
+        },
+        {
+          "id": "p9-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "なんとかなれーッ!!",
+          "en": "It'll work out somehow!!"
+        },
+        {
+          "id": "p9-6-3",
+          "panel": 6,
+          "type": "speech",
+          "ja": "あはは、なんとかなれー",
+          "en": "Ha ha, it'll work out somehow."
+        },
+        {
+          "id": "p9-6-4",
+          "panel": 6,
+          "type": "caption",
+          "ja": "――数日後。一階の窓口。",
+          "en": "--A few days later. The first-floor service counter."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": {
+        "1": [
+          0.5257,
+          0.0108,
+          0.9846,
+          0.495
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.5129,
+          0.2439
+        ],
+        "3": [
+          0.0154,
+          0.262,
+          0.5129,
+          0.495
+        ],
+        "4": [
+          0.0154,
+          0.5131,
+          0.9846,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p10-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "質問なんか、どうせ長ぇんだ!!",
+          "en": "Their questions are gonna be long anyway!!"
+        },
+        {
+          "id": "p10-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――議会の前の日。",
+          "en": "--The day before the council session."
+        },
+        {
+          "id": "p10-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "質問は、前もって届いてますよ",
+          "en": "The questions are sent over in advance, you know."
+        },
+        {
+          "id": "p10-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "通告っていうんです",
+          "en": "It's called giving notice.",
+          "note": "In many Japanese local councils, members must submit the gist of their general questions in advance (tsūkoku), so officials can prepare answers."
+        },
+        {
+          "id": "p10-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "三秒で読んだ!!",
+          "en": "Read it in three seconds!!"
+        },
+        {
+          "id": "p10-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "レナさん、原稿の確認は？",
+          "en": "Rena, did you check the script?"
+        },
+        {
+          "id": "p10-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……あと一回、見てから",
+          "en": "...After I watch this one more time."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.0154,
+          0.2981,
+          0.9846,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p11-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "修繕費、三億円の不足をどう埋めるのか",
+          "en": "How will the city cover the three-hundred-million-yen shortfall for the repairs?"
+        },
+        {
+          "id": "p11-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――十二月議会。一般質問。",
+          "en": "--December council session. General questions."
+        },
+        {
+          "id": "p11-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……二十倍を、信じよう",
+          "en": "...I'll trust in the twenty times."
+        },
+        {
+          "id": "p11-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "なんとかなれーッ!!",
+          "en": "It'll work out somehow!!"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": {
+        "1": [
+          0.6697,
+          0.0108,
+          0.9846,
+          0.2322
+        ],
+        "2": [
+          0.3432,
+          0.0108,
+          0.6568,
+          0.2322
+        ],
+        "3": [
+          0.0154,
+          0.0108,
+          0.3303,
+          0.2322
+        ],
+        "4": [
+          0.347,
+          0.2502,
+          0.9846,
+          0.9223
+        ],
+        "5": [
+          0.0154,
+          0.2502,
+          0.3342,
+          0.5863
+        ],
+        "6": [
+          0.0154,
+          0.6043,
+          0.3342,
+          0.8284
+        ]
+      },
+      "lines": [
+        {
+          "id": "p12-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "なんで笑わねえ!? 二十倍だぞ!!",
+          "en": "Why isn't anyone laughing!? It got twenty times the views!!"
+        },
+        {
+          "id": "p12-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "で、いつですか",
+          "en": "So, when?"
+        },
+        {
+          "id": "p12-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "三億円は、どこから",
+          "en": "And where will the three hundred million come from?"
+        },
+        {
+          "id": "p12-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "……それも、なんとか",
+          "en": "...That'll work out somehow too."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4625
+        ],
+        "2": [
+          0.4113,
+          0.4806,
+          0.9846,
+          0.7498
+        ],
+        "3": [
+          0.0154,
+          0.4806,
+          0.3985,
+          0.7498
+        ],
+        "4": [
+          0.6697,
+          0.7678,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.3432,
+          0.7678,
+          0.6568,
+          0.9892
+        ],
+        "6": [
+          0.0154,
+          0.7678,
+          0.3303,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p13-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "げ、現在、関係各所と連携し……",
+          "en": "Cu-currently, in cooperation with all relevant parties..."
+        },
+        {
+          "id": "p13-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ひと月待って、なんとかなれって何だ!!",
+          "en": "A month of waiting, and all we get is \"it'll work out somehow\"!?"
+        },
+        {
+          "id": "p13-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "苦情、四十件目です",
+          "en": "That's the fortieth complaint."
+        },
+        {
+          "id": "p13-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "か、課長!! 見てました!?",
+          "en": "S-Section Chief!! You saw that!?"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.4137
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.4137
+        ],
+        "3": [
+          0.6015,
+          0.4318,
+          0.9846,
+          0.701
+        ],
+        "4": [
+          0.0154,
+          0.4318,
+          0.5887,
+          0.701
+        ],
+        "5": [
+          0.6015,
+          0.7191,
+          0.9846,
+          0.9883
+        ],
+        "6": [
+          0.0154,
+          0.7191,
+          0.5887,
+          0.9883
+        ]
+      },
+      "lines": [
+        {
+          "id": "p14-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "右に戻せば、済む話だろう",
+          "en": "Just go back to the right-hand one and be done with it."
+        },
+        {
+          "id": "p14-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "右は、ちゃんと仕事してる感じがする",
+          "en": "The right one at least feels like it's doing its job."
+        },
+        {
+          "id": "p14-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "中身、同じですよ",
+          "en": "They say the same thing."
+        },
+        {
+          "id": "p14-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "言葉だけ、出勤してます",
+          "en": "Only the words showed up for work."
+        },
+        {
+          "id": "p14-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "じゃあ、左は!?",
+          "en": "Then what about the left!?"
+        },
+        {
+          "id": "p14-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "左は、有給です",
+          "en": "The left is on paid leave."
+        },
+        {
+          "id": "p14-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "では、あの動画で何が伝わったんだ",
+          "en": "Then what did that video actually get across?"
+        },
+        {
+          "id": "p14-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……市長が、両手を上げられることッス",
+          "en": "...That the mayor can raise both hands."
+        },
+        {
+          "id": "p14-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "答弁は、議員の向こうの市民への約束です",
+          "en": "A council answer is a promise to the citizens behind the council member."
+        },
+        {
+          "id": "p14-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "決まってないなら、何が決まってないかを言うの",
+          "en": "If it's not decided, say what isn't decided."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.6251
+        ],
+        "5": [
+          0.0154,
+          0.6432,
+          0.3342,
+          0.9702
+        ]
+      },
+      "lines": [
+        {
+          "id": "p15-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "決まってるのは、補助の申請と範囲の見直し",
+          "en": "What's decided: applying for a subsidy, and reviewing the scope of the work."
+        },
+        {
+          "id": "p15-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "補助って、県になんとかなれって頼むやつッスか",
+          "en": "A subsidy, like asking the prefecture to make it work out somehow?"
+        },
+        {
+          "id": "p15-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……それを、ちゃんと書くんだ",
+          "en": "...Write that down, properly."
+        },
+        {
+          "id": "p15-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "もう、三行にしてあります",
+          "en": "Already cut to three lines."
+        },
+        {
+          "id": "p15-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "来月までに、決まらなかったら？",
+          "en": "And if it isn't decided by next month?"
+        },
+        {
+          "id": "p15-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "何が決まらなかったか、報告するんです",
+          "en": "Then you report what wasn't decided."
+        },
+        {
+          "id": "p15-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……どっちにしても、報告か",
+          "en": "...So either way, I report."
+        },
+        {
+          "id": "p15-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "決まってなくても、来月は報告するッス",
+          "en": "Even if it's not decided, you report next month."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.4472
+        ],
+        "5": [
+          0.0154,
+          0.4652,
+          0.3342,
+          0.6893
+        ],
+        "6": [
+          0.0154,
+          0.7073,
+          0.3342,
+          0.9313
+        ]
+      },
+      "lines": [
+        {
+          "id": "p16-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "市民会館の件、その後は",
+          "en": "About the civic hall. Any update?"
+        },
+        {
+          "id": "p16-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――年が明けて、一月。全員協議会。",
+          "en": "--The new year. January. Plenary council meeting."
+        },
+        {
+          "id": "p16-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "財源は未確保。補助申請と範囲の見直し中です",
+          "en": "Funding is not yet secured. We are applying for a subsidy and reviewing the scope."
+        },
+        {
+          "id": "p16-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "進捗は、来月ご報告します",
+          "en": "I will report on progress next month."
+        },
+        {
+          "id": "p16-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "分かりました。では、来月",
+          "en": "Understood. Next month, then."
+        },
+        {
+          "id": "p16-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "合唱団、待ってますから",
+          "en": "The choir is waiting."
+        },
+        {
+          "id": "p16-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "じ、地味ィ……",
+          "en": "S-so plaaain..."
+        },
+        {
+          "id": "p16-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "再生数、十分の一です",
+          "en": "One-tenth the views."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "panels": {
+        "1": [
+          0.4871,
+          0.0108,
+          0.9846,
+          0.2439
+        ],
+        "2": [
+          0.4871,
+          0.262,
+          0.9846,
+          0.495
+        ],
+        "3": [
+          0.0154,
+          0.0108,
+          0.4743,
+          0.495
+        ],
+        "4": [
+          0.0154,
+          0.5131,
+          0.9846,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p17-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……『分かりました』、だって",
+          "en": "...She said, \"Understood.\""
+        },
+        {
+          "id": "p17-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "源田さん。協議会が済むまで、お待ちしていました",
+          "en": "Mr. Genda. I've been waiting until the council meeting was over."
+        },
+        {
+          "id": "p17-2-2",
+          "panel": 2,
+          "type": "caption",
+          "ja": "――そのころ、地下。",
+          "en": "--Meanwhile, in the basement."
+        },
+        {
+          "id": "p17-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "さ、『さん』付けェェ!!",
+          "en": "\"M-MISTER\" Genda!!"
+        },
+        {
+          "id": "p17-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "再生数二十倍の実績、でしたね",
+          "en": "The man behind twenty times the views, wasn't it?"
+        },
+        {
+          "id": "p17-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "広報誌にも、お名前が載りますよ",
+          "en": "Your name will be in the newsletter, too."
+        },
+        {
+          "id": "p17-4-3",
+          "panel": 4,
+          "type": "speech",
+          "ja": "『失敗事例』の欄に",
+          "en": "In the \"Failure Case Studies\" section."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4598
+        ],
+        "2": [
+          0.4113,
+          0.4779,
+          0.9846,
+          0.7471
+        ],
+        "3": [
+          0.0154,
+          0.4779,
+          0.3985,
+          0.7471
+        ],
+        "4": [
+          0.5064,
+          0.7651,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.0154,
+          0.7651,
+          0.4936,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p18-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "講師は、失敗したご本人たちです",
+          "en": "Our instructors are the very people who failed."
+        },
+        {
+          "id": "p18-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――一週間後。庁内研修。",
+          "en": "--One week later. In-house training."
+        },
+        {
+          "id": "p18-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "この顔で止めるのかい",
+          "en": "You're freezing it on this face?"
+        },
+        {
+          "id": "p18-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ここから説明なんで",
+          "en": "That's where the explanation starts."
+        },
+        {
+          "id": "p18-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "伸びたのに、なぜ失敗なんですか",
+          "en": "It went viral, so why is it a failure?"
+        },
+        {
+          "id": "p18-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "数字だけで、伝わったと思い込んだ",
+          "en": "We assumed the numbers alone meant it got across."
+        },
+        {
+          "id": "p18-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……おれは今も、二十倍が好きッス",
+          "en": "...I still love twenty times the views."
+        },
+        {
+          "id": "p18-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……講師が言うな",
+          "en": "...Not something the instructor should say."
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.6697,
+          0.2981,
+          0.9846,
+          0.5194
+        ],
+        "4": [
+          0.3432,
+          0.2981,
+          0.6568,
+          0.5194
+        ],
+        "5": [
+          0.0154,
+          0.2981,
+          0.3303,
+          0.5194
+        ],
+        "6": [
+          0.0154,
+          0.5375,
+          0.9846,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p19-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "アンケートの集計、出ました",
+          "en": "The survey results are in."
+        },
+        {
+          "id": "p19-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "研修、終了。",
+          "en": "Training: complete."
+        },
+        {
+          "id": "p19-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ど、どうだった",
+          "en": "H-how did it go?"
+        },
+        {
+          "id": "p19-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "よっしゃあ!!",
+          "en": "Yesss!!"
+        },
+        {
+          "id": "p19-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "伝わった……！",
+          "en": "It got across...!"
+        },
+        {
+          "id": "p19-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "わからないなぁ",
+          "en": "I don't get it."
+        }
+      ]
+    }
+  ]
+}
