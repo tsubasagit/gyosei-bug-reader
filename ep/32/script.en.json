@@ -1,0 +1,1068 @@
+{
+  "episode": "32",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p1-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "広報から応援に来た影山さんよ",
+          "en": "This is Kageyama. She's on loan from PR."
+        },
+        {
+          "id": "p1-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "よろしくお願いいたします",
+          "en": "Pleased to be working with you."
+        },
+        {
+          "id": "p1-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "新人紹介！ 撮るぞ！",
+          "en": "New-hire intro! Rolling!"
+        },
+        {
+          "id": "p1-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔出しはお断りしています",
+          "en": "I don't show my face on camera."
+        },
+        {
+          "id": "p1-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これ被って声だけ！",
+          "en": "Wear this, then. Just your voice!"
+        },
+        {
+          "id": "p1-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "声出しもお断りしています",
+          "en": "I don't do voice either."
+        },
+        {
+          "id": "p1-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……何なら出せんだよ",
+          "en": "...So what DO you do?"
+        },
+        {
+          "id": "p1-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "初稿です",
+          "en": "My first draft."
+        },
+        {
+          "id": "p1-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "先に反省会かよ",
+          "en": "A review before we've even started?"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p2-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "着任前に、係の動画を全部拝見しました",
+          "en": "Before starting, I watched every video this section has made."
+        },
+        {
+          "id": "p2-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ちょうど撮影の依頼があるの",
+          "en": "As it happens, we've got a filming request."
+        },
+        {
+          "id": "p2-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "市民会館の片づけ方よ",
+          "en": "How to tidy up the civic hall."
+        },
+        {
+          "id": "p2-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "毎回、おれが説明してるやつか",
+          "en": "The thing I explain every single time?"
+        },
+        {
+          "id": "p2-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "一回撮れば、あとは動画が働く！",
+          "en": "Film it once, and the video does the work!"
+        },
+        {
+          "id": "p2-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "じゃ、おれの分も頼む！",
+          "en": "Then you can take my share too!"
+        },
+        {
+          "id": "p2-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "どさくさに紛れて渡さないの",
+          "en": "Don't sneak your job onto her."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p3-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "撮影と編集は担当します",
+          "en": "I'll handle the filming and editing."
+        },
+        {
+          "id": "p3-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "市役所の怪力男",
+          "en": "The City Hall Strongman"
+        },
+        {
+          "id": "p3-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "椅子の戻し方",
+          "en": "How to Put Chairs Away"
+        },
+        {
+          "id": "p3-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これなら、椅子で探せます",
+          "en": "This way, people can search for 'chairs.'"
+        },
+        {
+          "id": "p3-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれが消えた",
+          "en": "I disappeared."
+        },
+        {
+          "id": "p3-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "バズる気ねえのか",
+          "en": "You don't even want it to go viral?"
+        },
+        {
+          "id": "p3-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ありません",
+          "en": "No."
+        },
+        {
+          "id": "p3-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "まずは会館の利用者向けよ",
+          "en": "It's for people using the hall first."
+        },
+        {
+          "id": "p3-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "次の利用までに、試作を一本",
+          "en": "One trial video before the next booking."
+        },
+        {
+          "id": "p3-1-10",
+          "panel": 1,
+          "type": "speech",
+          "ja": "昼寝までに終わらせる！",
+          "en": "I'll wrap it up before nap time!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p4-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "椅子を戻すところから",
+          "en": "Let's start with putting the chairs back."
+        },
+        {
+          "id": "p4-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "そんなもん、一瞬だ",
+          "en": "That takes two seconds."
+        },
+        {
+          "id": "p4-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "手で目印が隠れています",
+          "en": "Your hand is covering the mark."
+        },
+        {
+          "id": "p4-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "持たなきゃ運べねえぞ",
+          "en": "I can't carry it without holding it."
+        },
+        {
+          "id": "p4-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "戻す場所が見えません",
+          "en": "I can't see where it goes back."
+        },
+        {
+          "id": "p4-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれ、どこにいればいい？",
+          "en": "So where am I supposed to stand?"
+        },
+        {
+          "id": "p4-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツ、腰つるわよ",
+          "en": "Tetsu, you'll throw your back out."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p5-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "次は、置く向きを",
+          "en": "Next, which way it faces."
+        },
+        {
+          "id": "p5-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "また出すの!?",
+          "en": "Again!?"
+        },
+        {
+          "id": "p5-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "持つ位置",
+          "en": "Where to hold"
+        },
+        {
+          "id": "p5-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "向き",
+          "en": "Which way"
+        },
+        {
+          "id": "p5-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "戻す場所",
+          "en": "Where it goes"
+        },
+        {
+          "id": "p5-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "迷うところを、残さずに",
+          "en": "Every spot where someone might get stuck."
+        },
+        {
+          "id": "p5-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "私の手も足りないんだけど",
+          "en": "I'm running out of hands too."
+        },
+        {
+          "id": "p5-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "動画が働く前に、おれが働きすぎだ!!",
+          "en": "Before the video does any work, I'm working myself to death!!"
+        },
+        {
+          "id": "p5-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "素材はそろいました",
+          "en": "We have all the footage."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p6-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "椅子が見えねえ",
+          "en": "I can't even see the chair."
+        },
+        {
+          "id": "p6-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "注意事項を入れると、どうしても",
+          "en": "Once I add the safety notes, it just..."
+        },
+        {
+          "id": "p6-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "何を最初にしてほしいの？",
+          "en": "What do you want them to do first?"
+        },
+        {
+          "id": "p6-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "その前に、確認が三つあります",
+          "en": "Before that, there are three things to check."
+        },
+        {
+          "id": "p6-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "動画じゃなくて、注意書きだろ！",
+          "en": "That's not a video, that's a warning label!"
+        },
+        {
+          "id": "p6-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "初めての人に、見てもらおう",
+          "en": "Let's show it to someone who's new here."
+        },
+        {
+          "id": "p6-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……はい",
+          "en": "...Okay."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p7-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "この案内、試していただけますか",
+          "en": "Would you mind trying out this guide?"
+        },
+        {
+          "id": "p7-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "私、ここ初めてなの",
+          "en": "It's my first time here."
+        },
+        {
+          "id": "p7-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今、どこを持ったの？",
+          "en": "Wait, where did he hold it?"
+        },
+        {
+          "id": "p7-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "読んでたら、手を見逃しちゃった",
+          "en": "I was reading, so I missed his hands."
+        },
+        {
+          "id": "p7-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれの手、どこ行った!?",
+          "en": "Where'd my hands go!?"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p8-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "抜けがあると、困ると思って",
+          "en": "I thought people would be stuck if I left anything out."
+        },
+        {
+          "id": "p8-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "一度には見られないのね",
+          "en": "You can't take it all in at once."
+        },
+        {
+          "id": "p8-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "こっち持てば、ぶつからねえ",
+          "en": "Hold it here and it won't bump anything."
+        },
+        {
+          "id": "p8-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あ、分かった",
+          "en": "Oh, I get it."
+        },
+        {
+          "id": "p8-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "そう!! それで終わり!",
+          "en": "Yes!! That's all there is!"
+        },
+        {
+          "id": "p8-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……それを撮りたいです",
+          "en": "...That's what I want to film."
+        },
+        {
+          "id": "p8-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "出演料、出るか？",
+          "en": "Do I get an appearance fee?"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p9-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "さっきと同じように、お願いします",
+          "en": "Just like before, please."
+        },
+        {
+          "id": "p9-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここ持つ。ここに置く。終わり",
+          "en": "Hold here. Put it here. Done."
+        },
+        {
+          "id": "p9-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "持つ位置",
+          "en": "Where to hold"
+        },
+        {
+          "id": "p9-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "文字は、ここね",
+          "en": "The text goes here."
+        },
+        {
+          "id": "p9-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "はい",
+          "en": "Got it."
+        },
+        {
+          "id": "p9-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここ、待ちすぎ",
+          "en": "Too much waiting here."
+        },
+        {
+          "id": "p9-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "切ります",
+          "en": "Cutting it."
+        },
+        {
+          "id": "p9-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれの説明、短いだろ！",
+          "en": "My explanation's short, right!"
+        },
+        {
+          "id": "p9-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "短いのは、早く昼寝したいからでしょ",
+          "en": "It's short because you want to nap sooner."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p10-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "利用が終わって",
+          "en": "After the event..."
+        },
+        {
+          "id": "p10-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "こちらを見ながら、お願いします",
+          "en": "Please follow along with this."
+        },
+        {
+          "id": "p10-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここね",
+          "en": "Here, right?"
+        },
+        {
+          "id": "p10-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "できた",
+          "en": "Done!"
+        },
+        {
+          "id": "p10-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "見たか！ おれ抜きで終わった！",
+          "en": "See that! Done without me!"
+        },
+        {
+          "id": "p10-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "そんなに喜ぶこと？",
+          "en": "Is that something to celebrate?"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p11-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "この動画、作った方？",
+          "en": "Did you make this video?"
+        },
+        {
+          "id": "p11-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "はい",
+          "en": "Yes."
+        },
+        {
+          "id": "p11-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "次も、これを見ればできますね",
+          "en": "Next time I can just watch this and do it."
+        },
+        {
+          "id": "p11-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……よかったです",
+          "en": "...I'm glad."
+        },
+        {
+          "id": "p11-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "再生 1回",
+          "en": "1 view"
+        },
+        {
+          "id": "p11-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "再生一回で、そんなうれしいか？",
+          "en": "One view and you're that happy?"
+        },
+        {
+          "id": "p11-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "もう、聞かずにできますから",
+          "en": "I can do it without asking now."
+        },
+        {
+          "id": "p11-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "3回",
+          "en": "3 views"
+        },
+        {
+          "id": "p11-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ほら、二回、三回",
+          "en": "Look, two, three..."
+        },
+        {
+          "id": "p11-1-10",
+          "panel": 1,
+          "type": "speech",
+          "ja": "数えません",
+          "en": "I'm not counting."
+        },
+        {
+          "id": "p11-1-11",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今、うれしかったでしょ",
+          "en": "You were happy just now, weren't you."
+        },
+        {
+          "id": "p11-1-12",
+          "panel": 1,
+          "type": "speech",
+          "ja": "業務上、望ましい結果です",
+          "en": "It is a desirable outcome, professionally."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p12-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "説明係、ただいま閉店！",
+          "en": "The Explainer is now closed!"
+        },
+        {
+          "id": "p12-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "その準備だけは早いわね",
+          "en": "You're fast at that, at least."
+        },
+        {
+          "id": "p12-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "次からは動画に聞け",
+          "en": "From now on, ask the video."
+        },
+        {
+          "id": "p12-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……椅子だけじゃ、まだ呼ばれる",
+          "en": "...Just chairs, and they'll still call me."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p13-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ほかの備品も、まとめて撮るぞ！",
+          "en": "Let's film all the other equipment too!"
+        },
+        {
+          "id": "p13-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "テツの実演で？",
+          "en": "With you demonstrating?"
+        },
+        {
+          "id": "p13-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "もちろん！",
+          "en": "Of course!"
+        },
+        {
+          "id": "p13-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今だけ働けば、明日から全部休める!!",
+          "en": "Work now, and I can rest from tomorrow on!!"
+        },
+        {
+          "id": "p13-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕事をなくす計画だけは熱心ね",
+          "en": "You're only ever eager about plans to get out of work."
+        },
+        {
+          "id": "p13-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "では、必要な場面を出します",
+          "en": "Then I'll list the shots we need."
+        },
+        {
+          "id": "p13-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "よし！ 一気に済ます！",
+          "en": "Right! Knock it all out at once!"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p14-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "机",
+          "en": "Desk"
+        },
+        {
+          "id": "p14-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "仕切り",
+          "en": "Partition"
+        },
+        {
+          "id": "p14-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "演台",
+          "en": "Podium"
+        },
+        {
+          "id": "p14-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "掲示板",
+          "en": "Notice board"
+        },
+        {
+          "id": "p14-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "マイクスタンド",
+          "en": "Mic stand"
+        },
+        {
+          "id": "p14-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔のアップ",
+          "en": "Face close-up"
+        },
+        {
+          "id": "p14-1-7",
+          "panel": 1,
+          "type": "speech",
+          "ja": "手元",
+          "en": "Hands"
+        },
+        {
+          "id": "p14-1-8",
+          "panel": 1,
+          "type": "speech",
+          "ja": "これが『全部』です",
+          "en": "This is 'everything.'"
+        },
+        {
+          "id": "p14-1-9",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれの昼寝より長えぞ!!",
+          "en": "That's longer than my nap!!"
+        },
+        {
+          "id": "p14-1-10",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔のカット、多いな",
+          "en": "Lot of face shots."
+        },
+        {
+          "id": "p14-1-11",
+          "panel": 1,
+          "type": "speech",
+          "ja": "明日から休むんでしょ？",
+          "en": "You're resting from tomorrow, aren't you?"
+        },
+        {
+          "id": "p14-1-12",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……今も休みてえ",
+          "en": "...I want to rest now."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p15-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "新人の手のほうが、初めての人っぽいだろ!?",
+          "en": "The new hire's hands look more like a first-timer's, right!?"
+        },
+        {
+          "id": "p15-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "撮影と編集を担当しています",
+          "en": "I handle filming and editing."
+        },
+        {
+          "id": "p15-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "こっちも、手がふさがってるわよ",
+          "en": "My hands are full too."
+        },
+        {
+          "id": "p15-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……顔を断りゃ、出番は半分だ",
+          "en": "...Refuse the face shots, and my part's cut in half."
+        },
+        {
+          "id": "p15-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔出しはお断りします",
+          "en": "I don't show my face on camera."
+        },
+        {
+          "id": "p15-1-6",
+          "panel": 1,
+          "type": "speech",
+          "ja": "はい",
+          "en": "Understood."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": {
+        "1": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "id": "p16-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "では、顔以外で",
+          "en": "Then, anything but the face."
+        },
+        {
+          "id": "p16-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おう。顔以外なら好きにしろ",
+          "en": "Sure. Anything but the face, go nuts."
+        },
+        {
+          "id": "p16-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔以外、全部出てるじゃねえか！！",
+          "en": "I'm in EVERYTHING except my face!!"
+        },
+        {
+          "id": "p16-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔は守れたわね",
+          "en": "Well, you saved your face."
+        },
+        {
+          "id": "p16-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "顔の分だけ、減りました",
+          "en": "It went down by exactly one face."
+        }
+      ]
+    }
+  ]
+}

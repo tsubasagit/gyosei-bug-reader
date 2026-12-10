@@ -5040,6 +5040,119 @@
         "niconico": "https://manga.nicovideo.jp/watch/mg1184342",
         "pixiv": "https://www.pixiv.net/artworks/152944790"
       }
+    },
+    {
+      "id": "32",
+      "number": 32,
+      "title": "顔以外、お願いします",
+      "subtitle": "顔出しNG（手元だけの動画）",
+      "summary": "広報から地下の係へ応援に来た新人・影山しずかは、顔出しも声出しもお断り。市民会館の片づけ動画を頼まれたテツは「一回撮れば、あとは動画が働く」と昼寝の皮算用。顔を断れば出番は半分――のはずだった。",
+      "published": "2026-12-10",
+      "tags": [
+        "顔出しNG",
+        "手元動画",
+        "動画マニュアル",
+        "広報",
+        "新人",
+        "市民会館"
+      ],
+      "title_en": "Anything But the Face",
+      "subtitle_en": "No Face on Camera",
+      "summary_en": "Kageyama Shizuka, a new hire on loan from PR, turns down every request to show her face or even her voice on camera. Tasked with a video on how to tidy up the civic hall, Tetsu figures: \"Film it once, and the video does the work\" -- and starts planning his naps. Skip the face shots, and his part shrinks by half. That was the plan, anyway.",
+      "pages": [
+        "p00.webp",
+        "p01.webp",
+        "p02.webp",
+        "p03.webp",
+        "p04.webp",
+        "p05.webp",
+        "p06.webp",
+        "p07.webp",
+        "p08.webp",
+        "p09.webp",
+        "p10.webp",
+        "p11.webp",
+        "p12.webp",
+        "p13.webp",
+        "p14.webp",
+        "p15.webp",
+        "p16.webp"
+      ],
+      "sizes": [
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ],
+        [
+          1024,
+          1536
+        ]
+      ],
+      "hasCover": true,
+      "crop": null,
+      "genres": [
+        "市役所の働き方"
+      ]
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",

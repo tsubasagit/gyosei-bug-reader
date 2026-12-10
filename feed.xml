@@ -6,7 +6,15 @@
     <atom:link href="https://tsubasagit.github.io/gyosei-bug-reader/feed.xml" rel="self" type="application/rss+xml"/>
     <description>梨ヶ坂市役所の地下にある「特務トレンド係」を舞台にした、1話完結のギャグ漫画。金とサボりのために制度と技術を一夜漬けで覚える源田テツが、力技で市民の困りごとを片づけてしまう。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>第32話「顔以外、お願いします」</title>
+      <link>https://tsubasagit.github.io/gyosei-bug-reader/ep/32/</link>
+      <guid isPermaLink="true">https://tsubasagit.github.io/gyosei-bug-reader/ep/32/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <description>～顔出しNG（手元だけの動画）～ 広報から地下の係へ応援に来た新人・影山しずかは、顔出しも声出しもお断り。市民会館の片づけ動画を頼まれたテツは「一回撮れば、あとは動画が働く」と昼寝の皮算用。顔を断れば出番は半分――のはずだった。</description>
+      <enclosure url="https://tsubasagit.github.io/gyosei-bug-reader/ep/32/thumb.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>第31話「答弁、なんとかなれーッ」</title>
       <link>https://tsubasagit.github.io/gyosei-bug-reader/ep/31/</link>
