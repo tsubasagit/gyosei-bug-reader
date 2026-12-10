@@ -5152,7 +5152,11 @@
       "crop": null,
       "genres": [
         "市役所の働き方"
-      ]
+      ],
+      "links": {
+        "niconico": "https://manga.nicovideo.jp/watch/mg1185895",
+        "pixiv": "https://www.pixiv.net/artworks/153059548"
+      }
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",
