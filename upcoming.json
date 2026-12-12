@@ -17,6 +17,18 @@
       "date": "2026-12-14",
       "genres": [],
       "cover": "assets/upcoming/33.webp"
+    },
+    {
+      "number": 34,
+      "title": "億り人、四〇一号室",
+      "subtitle": "暗号資産の乱高下（ボラティリティ）",
+      "date": "2026-12-17",
+      "genres": [
+        "時事",
+        "町内会・団地",
+        "お金・税"
+      ],
+      "cover": "assets/upcoming/34.webp"
     }
   ]
 }
