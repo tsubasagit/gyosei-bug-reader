@@ -224,6 +224,12 @@ def build_top(series, eps, EN):
     if oneshots:
         oneshots.decompose()
     rewrite_urls(soup, lambda v: '../' + v if v.startswith('assets/') or v == 'feed.xml' else v)
+    # 日本語トップの画像 ep/<話>/thumb.webp など（「ほかでも読める」の表紙）は、en/ から見ると ../ep/。
+    # リンク（a の href="ep/…"）は英語の話 en/ep/ へ行かせたいので、画像だけ直す（2026-12-13）
+    for el in soup.find_all(['img', 'source']):
+        v = el.get('src')
+        if v and v.startswith('ep/'):
+            el['src'] = '../' + v
 
     # 話の一覧を最初から書いておく（top.js が読み込んだら同じものに描き直す）
     latest = eps[-1]
