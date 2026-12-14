@@ -1,0 +1,1509 @@
+{
+  "episode": "33",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4625
+        ],
+        "2": [
+          0.4113,
+          0.4806,
+          0.9846,
+          0.7498
+        ],
+        "3": [
+          0.0154,
+          0.4806,
+          0.3985,
+          0.7498
+        ],
+        "4": [
+          0.6697,
+          0.7678,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.3432,
+          0.7678,
+          0.6568,
+          0.9892
+        ],
+        "6": [
+          0.0154,
+          0.7678,
+          0.3303,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p1-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "回覧。読んで、回して",
+          "en": "Memo. Read it and pass it on."
+        },
+        {
+          "id": "p1-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "人事課の『兼業許可の基準』よ",
+          "en": "It's HR's \"Criteria for Approving Side Jobs.\""
+        },
+        {
+          "id": "p1-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "十月。梨ヶ坂市役所・地下、特務トレンド係。",
+          "en": "October. Nashigasaka City Hall, basement: the Special Trend Unit."
+        },
+        {
+          "id": "p1-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "副業？ めんどくせえ",
+          "en": "A side job? What a pain."
+        },
+        {
+          "id": "p1-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "おれの本業は昼寝だ",
+          "en": "My main job is napping."
+        },
+        {
+          "id": "p1-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "係のリーダーとして言う。本業は仕事!!",
+          "en": "As unit leader, I'm telling you: your main job is WORK!!"
+        },
+        {
+          "id": "p1-3-2",
+          "panel": 3,
+          "type": "caption",
+          "ja": "流行りの相談を受ける係。",
+          "en": "The unit that handles questions about whatever's trending."
+        },
+        {
+          "id": "p1-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "僕は、ここが副業です",
+          "en": "For me, this place is the side job."
+        },
+        {
+          "id": "p1-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "皆さん、どうぞご自由に",
+          "en": "Everyone, feel free."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": {
+        "1": [
+          0.5257,
+          0.0108,
+          0.9846,
+          0.495
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.5129,
+          0.2439
+        ],
+        "3": [
+          0.0154,
+          0.262,
+          0.5129,
+          0.495
+        ],
+        "4": [
+          0.0154,
+          0.5131,
+          0.9846,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p2-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あら、5階の若いの",
+          "en": "Oh, it's the young fella from the fifth floor."
+        },
+        {
+          "id": "p2-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "その夜。尾根平団地、5号棟。",
+          "en": "That night. Onehira housing complex, Building 5."
+        },
+        {
+          "id": "p2-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "電球がね……",
+          "en": "The light bulb, you see..."
+        },
+        {
+          "id": "p2-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "膝が、言うこと聞かなくて",
+          "en": "My knees just won't cooperate."
+        },
+        {
+          "id": "p2-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……貸せ",
+          "en": "...Gimme that."
+        },
+        {
+          "id": "p2-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……明るい",
+          "en": "...It's bright."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": {
+        "1": [
+          0.6697,
+          0.0108,
+          0.9846,
+          0.2322
+        ],
+        "2": [
+          0.3432,
+          0.0108,
+          0.6568,
+          0.2322
+        ],
+        "3": [
+          0.0154,
+          0.0108,
+          0.3303,
+          0.2322
+        ],
+        "4": [
+          0.0154,
+          0.2502,
+          0.9846,
+          0.9313
+        ]
+      },
+      "lines": [
+        {
+          "id": "p3-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "孫の顔が見える、あれかい",
+          "en": "That thing where I can see my grandkid's face?"
+        },
+        {
+          "id": "p3-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "これ、少ないけど",
+          "en": "It's not much, but here."
+        },
+        {
+          "id": "p3-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……しまっとけ",
+          "en": "...Put that away."
+        },
+        {
+          "id": "p3-3-1",
+          "panel": 3,
+          "type": "caption",
+          "ja": "翌朝。",
+          "en": "The next morning."
+        },
+        {
+          "id": "p3-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "シズさんに聞いたよ。ついでに、うちの網戸も",
+          "en": "Shizu-san told me about you. And while you're at it, my window screen too."
+        },
+        {
+          "id": "p3-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……これ、金になるな",
+          "en": "...There's money in this."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.5064,
+          0.2981,
+          0.9846,
+          0.5221
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.4936,
+          0.5221
+        ],
+        "5": [
+          0.4113,
+          0.5402,
+          0.9846,
+          0.9431
+        ],
+        "6": [
+          0.0154,
+          0.5402,
+          0.3985,
+          0.9431
+        ]
+      },
+      "lines": [
+        {
+          "id": "p4-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "同じ日の昼。地下の係室。",
+          "en": "Same day, noon. The basement unit room."
+        },
+        {
+          "id": "p4-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……なんで急に回覧を読むの",
+          "en": "...Why are you suddenly reading the memo?"
+        },
+        {
+          "id": "p4-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "副業は、禁止じゃなくて許可制です",
+          "en": "Side jobs aren't banned. They need approval."
+        },
+        {
+          "id": "p4-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "許可さえ取れば、夜に稼げます",
+          "en": "Get approved, and you can earn at night."
+        },
+        {
+          "id": "p4-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "公表したってことは、解禁だ!!",
+          "en": "If they made it public, that means it's unbanned!!"
+        },
+        {
+          "id": "p4-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "許可なんて判子一個だろ!!",
+          "en": "Approval's just one stamp, right?!"
+        },
+        {
+          "id": "p4-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "解禁じゃない。基準を決めたの!",
+          "en": "It's not unbanned. They set criteria!"
+        },
+        {
+          "id": "p4-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "判子一個なわけないでしょ!",
+          "en": "And it's NOT just one stamp!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.4137
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.4137
+        ],
+        "3": [
+          0.4113,
+          0.4318,
+          0.9846,
+          0.701
+        ],
+        "4": [
+          0.0154,
+          0.4318,
+          0.3985,
+          0.701
+        ],
+        "5": [
+          0.4113,
+          0.7191,
+          0.9846,
+          0.9883
+        ],
+        "6": [
+          0.0154,
+          0.7191,
+          0.3985,
+          0.9883
+        ]
+      },
+      "lines": [
+        {
+          "id": "p5-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "赤嶺、ここに判子",
+          "en": "Akamine, stamp here."
+        },
+        {
+          "id": "p5-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "押さない",
+          "en": "I won't."
+        },
+        {
+          "id": "p5-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "5階の若いのは、ここって聞いてね",
+          "en": "They said the young fella from the fifth floor would be here."
+        },
+        {
+          "id": "p5-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "おかげで、夜が明るいよ",
+          "en": "Thanks to him, my nights are bright."
+        },
+        {
+          "id": "p5-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……内容は、問題ない、かも",
+          "en": "...The content is fine... maybe."
+        },
+        {
+          "id": "p5-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "これで、書類上の責任者ですね",
+          "en": "Now you're the person responsible on paper."
+        },
+        {
+          "id": "p5-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "予約管理は僕が。二割で",
+          "en": "I'll handle bookings. For twenty percent."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5257,
+          0.4833,
+          0.9846,
+          0.9675
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.5129,
+          0.7164
+        ],
+        "4": [
+          0.0154,
+          0.7344,
+          0.5129,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p6-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "副業の許可、くださーい!!",
+          "en": "I'd like approval for a side job, pleeease!!"
+        },
+        {
+          "id": "p6-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "三階、人事課。",
+          "en": "Third floor, Human Resources."
+        },
+        {
+          "id": "p6-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "服務担当の堅田です",
+          "en": "I'm Katada, in charge of staff conduct."
+        },
+        {
+          "id": "p6-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "この基準、私が作りました",
+          "en": "I wrote these criteria myself."
+        },
+        {
+          "id": "p6-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "作った本人なら、話が早え!!",
+          "en": "You wrote 'em? Then this'll be quick!!"
+        },
+        {
+          "id": "p6-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "早くしないで……",
+          "en": "Please don't make it quick..."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4598
+        ],
+        "2": [
+          0.4113,
+          0.4779,
+          0.9846,
+          0.7471
+        ],
+        "3": [
+          0.0154,
+          0.4779,
+          0.3985,
+          0.7471
+        ],
+        "4": [
+          0.5064,
+          0.7651,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.0154,
+          0.7651,
+          0.4936,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p7-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "基準は四つです。時間の外、本業に支障なし",
+          "en": "There are four criteria. Outside work hours. No hindrance to your main job."
+        },
+        {
+          "id": "p7-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "職務と利害が重ならない。信用を傷つけない",
+          "en": "No conflict of interest with your duties. Nothing that damages public trust."
+        },
+        {
+          "id": "p7-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "支障？ おれの本業は昼寝だ",
+          "en": "Hindrance? My main job is napping."
+        },
+        {
+          "id": "p7-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "出しようがねえ",
+          "en": "Can't hinder that."
+        },
+        {
+          "id": "p7-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……ふふ",
+          "en": "...Heh."
+        },
+        {
+          "id": "p7-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "職員が胸を張って副業できる市に",
+          "en": "I want this to be a city where staff can do side jobs with their heads held high."
+        },
+        {
+          "id": "p7-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "したいんです",
+          "en": "That's what I want."
+        },
+        {
+          "id": "p7-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……胸を張れる副業なら、ね",
+          "en": "...As long as it's a side job you can hold your head high about."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5064,
+          0.4833,
+          0.9846,
+          0.9874
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.4936,
+          0.9874
+        ]
+      },
+      "lines": [
+        {
+          "id": "p8-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "許可、出たァァ!!",
+          "en": "Approval, GRANTED!!"
+        },
+        {
+          "id": "p8-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "三日後。",
+          "en": "Three days later."
+        },
+        {
+          "id": "p8-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "許可は、書いた中身にだけ出ます",
+          "en": "Approval covers only what you wrote down."
+        },
+        {
+          "id": "p8-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "中身を増やすなら、出し直しです",
+          "en": "If you add more to it, you have to apply again."
+        },
+        {
+          "id": "p8-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "何やってもいい許可だ!!",
+          "en": "It's approval to do whatever I want!!"
+        },
+        {
+          "id": "p8-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……そう、かしら",
+          "en": "...Is it, though?"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4598
+        ],
+        "2": [
+          0.6015,
+          0.4779,
+          0.9846,
+          0.7471
+        ],
+        "3": [
+          0.0154,
+          0.4779,
+          0.5887,
+          0.7471
+        ],
+        "4": [
+          0.5064,
+          0.7651,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.0154,
+          0.7651,
+          0.4936,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p9-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "並べ並べ。順番だ",
+          "en": "Line up, line up. Wait your turn."
+        },
+        {
+          "id": "p9-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "夕方と土日。『5階の便利屋』開業。",
+          "en": "Evenings and weekends: \"Fifth-Floor Handyman\" opens for business."
+        },
+        {
+          "id": "p9-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "まかせろ!!",
+          "en": "Leave it to me!!"
+        },
+        {
+          "id": "p9-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ほいほいほいっ",
+          "en": "Hup, hup, hup!"
+        },
+        {
+          "id": "p9-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "今週四十件、二万円です",
+          "en": "Forty jobs this week. Twenty thousand yen."
+        },
+        {
+          "id": "p9-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "二万……!",
+          "en": "Twenty thousand...!"
+        },
+        {
+          "id": "p9-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "僕は九時に帰ります",
+          "en": "I'm going home at nine."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.0154,
+          0.2981,
+          0.9846,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p10-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ここ。押してみな",
+          "en": "Here. Try pressing it."
+        },
+        {
+          "id": "p10-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "土曜の昼。シズさんの部屋。",
+          "en": "Saturday noon. Shizu-san's apartment."
+        },
+        {
+          "id": "p10-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ばあちゃん!",
+          "en": "Grandma!"
+        },
+        {
+          "id": "p10-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……顔、見られた",
+          "en": "...I got to see their faces."
+        },
+        {
+          "id": "p10-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "べ、別に。リピーターの確保だ",
+          "en": "I-it's nothing. Just keeping repeat customers."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.6251
+        ],
+        "5": [
+          0.0154,
+          0.6432,
+          0.3342,
+          0.9702
+        ]
+      },
+      "lines": [
+        {
+          "id": "p11-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ついでに市役所で、住民票をね",
+          "en": "And while you're at it, a resident certificate from City Hall."
+        },
+        {
+          "id": "p11-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "窓口が遠くてねえ",
+          "en": "The counter's so far away."
+        },
+        {
+          "id": "p11-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "夕方。5号棟302。",
+          "en": "Evening. Building 5, Apartment 302."
+        },
+        {
+          "id": "p11-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "うちは介護保険の申請を……",
+          "en": "For us, the long-term care insurance application..."
+        },
+        {
+          "id": "p11-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "役所の用事……？",
+          "en": "City Hall errands...?"
+        },
+        {
+          "id": "p11-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "これ、許可の中身に入ってます？",
+          "en": "Is this covered by your approval?"
+        },
+        {
+          "id": "p11-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "入ってる入ってる!! たぶん!!",
+          "en": "It is, it is!! Probably!!"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": {
+        "1": [
+          0.6015,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.5887,
+          0.28
+        ],
+        "3": [
+          0.0154,
+          0.2981,
+          0.9846,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p12-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "役所の用事こそ、おれの縄張りだ!!",
+          "en": "City Hall errands are MY turf!!"
+        },
+        {
+          "id": "p12-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "その足で。5階、テツの部屋の前。",
+          "en": "Straight from there. Fifth floor, outside Tetsu's door."
+        },
+        {
+          "id": "p12-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "毎日庁内にいるんだ。最速だろ",
+          "en": "I'm in that building every day. Nobody's faster."
+        },
+        {
+          "id": "p12-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "単価、上がるなら",
+          "en": "If the price goes up..."
+        },
+        {
+          "id": "p12-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "三千円。単価、六倍です",
+          "en": "Three thousand yen. Six times the price."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4598
+        ],
+        "2": [
+          0.4113,
+          0.4779,
+          0.9846,
+          0.8808
+        ],
+        "3": [
+          0.0154,
+          0.4779,
+          0.3985,
+          0.8808
+        ]
+      },
+      "lines": [
+        {
+          "id": "p13-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "むにゃ……住民票、三通……",
+          "en": "Mmf... resident certificates, three copies..."
+        },
+        {
+          "id": "p13-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "団地の外からも予約、来てます",
+          "en": "We're getting bookings from outside the complex too."
+        },
+        {
+          "id": "p13-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "今年の松は、よく伸びますね",
+          "en": "The pine is growing nicely this year."
+        },
+        {
+          "id": "p13-1-4",
+          "panel": 1,
+          "type": "caption",
+          "ja": "十日後。地下の係室。",
+          "en": "Ten days later. The basement unit room."
+        },
+        {
+          "id": "p13-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……これ、役所の申請書じゃない",
+          "en": "...This is a City Hall application form."
+        },
+        {
+          "id": "p13-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "やめさせたら、判子のレナさんも説明する側ですね",
+          "en": "If you stop him now, Rena-san, you're the one with the stamp who has to explain."
+        },
+        {
+          "id": "p13-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "いや、あの、今やめたら",
+          "en": "No, well, if we stop now..."
+        },
+        {
+          "id": "p13-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "私の判子が、その",
+          "en": "My stamp would, um..."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5257,
+          0.4833,
+          0.9846,
+          0.9675
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.5129,
+          0.7164
+        ],
+        "4": [
+          0.0154,
+          0.7344,
+          0.5129,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p14-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "源田さん、それ、全部……？",
+          "en": "Genda-san, are those all...?"
+        },
+        {
+          "id": "p14-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "平日、昼。一階、市民課。",
+          "en": "A weekday, noon. First floor, Resident Services."
+        },
+        {
+          "id": "p14-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "委任状つきだ。五十件、まとめて頼む!",
+          "en": "I've got letters of authorization. Fifty requests, all at once!"
+        },
+        {
+          "id": "p14-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "番号札も二十枚。全部おれのだ",
+          "en": "And twenty number tickets. All mine."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.692
+        ],
+        "2": [
+          0.4113,
+          0.71,
+          0.9846,
+          0.9792
+        ],
+        "3": [
+          0.0154,
+          0.71,
+          0.3985,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p15-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "源田さんの列はこちらァァ!!",
+          "en": "Genda-san's line is THIS WAY!!"
+        },
+        {
+          "id": "p15-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "進まねえぞ",
+          "en": "It's not moving."
+        },
+        {
+          "id": "p15-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "私の判子の列よ。乱れないで!!",
+          "en": "This is the line under my stamp. Keep it straight!!"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4625
+        ],
+        "2": [
+          0.6015,
+          0.4806,
+          0.9846,
+          0.7498
+        ],
+        "3": [
+          0.0154,
+          0.4806,
+          0.5887,
+          0.7498
+        ],
+        "4": [
+          0.6697,
+          0.7678,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.3432,
+          0.7678,
+          0.6568,
+          0.9892
+        ],
+        "6": [
+          0.0154,
+          0.7678,
+          0.3303,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p16-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あの職員が五十件も出すから、進まねえんだ!!",
+          "en": "That staffer filed FIFTY requests, that's why nothing's moving!!"
+        },
+        {
+          "id": "p16-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……拡散、二千件です",
+          "en": "...Two thousand shares."
+        },
+        {
+          "id": "p16-3-2",
+          "panel": 3,
+          "type": "caption",
+          "ja": "同じころ、地下の係室。",
+          "en": "Meanwhile, in the basement unit room."
+        },
+        {
+          "id": "p16-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "テツ!!",
+          "en": "TETSU!!"
+        },
+        {
+          "id": "p16-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "源田さんの列はこちら～!",
+          "en": "Genda-san's line is this waaay!"
+        },
+        {
+          "id": "p16-6-2",
+          "panel": 6,
+          "type": "caption",
+          "ja": "――市民課の前では。",
+          "en": "--Meanwhile, outside Resident Services."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4598
+        ],
+        "2": [
+          0.5064,
+          0.4779,
+          0.9846,
+          0.7019
+        ],
+        "3": [
+          0.0154,
+          0.4779,
+          0.4936,
+          0.7019
+        ],
+        "4": [
+          0.4113,
+          0.72,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.0797,
+          0.7651,
+          0.3985,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p17-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "それは、許可の外です",
+          "en": "That is outside your approval."
+        },
+        {
+          "id": "p17-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "代行は、職務と利害が重なります",
+          "en": "Running errands at City Hall conflicts with your duties."
+        },
+        {
+          "id": "p17-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "勤務中は、専念義務違反です",
+          "en": "Doing it during work hours violates your duty to devote yourself to your job."
+        },
+        {
+          "id": "p17-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "あなたが並ぶほど、皆が待つ",
+          "en": "The longer you stand in line, the longer everyone waits."
+        },
+        {
+          "id": "p17-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "私……ずるいこと、しちまったのかい",
+          "en": "Did I... do something sneaky?"
+        },
+        {
+          "id": "p17-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……ばあちゃんは、悪くねえ",
+          "en": "...You didn't do anything wrong, Grandma."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "panels": {
+        "1": [
+          0.5257,
+          0.0108,
+          0.9846,
+          0.495
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.5129,
+          0.2439
+        ],
+        "3": [
+          0.0154,
+          0.262,
+          0.5129,
+          0.495
+        ],
+        "4": [
+          0.4113,
+          0.5131,
+          0.9846,
+          0.916
+        ],
+        "5": [
+          0.0154,
+          0.5131,
+          0.3985,
+          0.916
+        ]
+      },
+      "lines": [
+        {
+          "id": "p18-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "廊下の奥から、靴音。",
+          "en": "Footsteps from the end of the hallway."
+        },
+        {
+          "id": "p18-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "許可は、取り消しです",
+          "en": "Your approval is revoked."
+        },
+        {
+          "id": "p18-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "第二土曜は、団地の出張窓口へ",
+          "en": "On second Saturdays, you'll staff the pop-up service counter at the complex."
+        },
+        {
+          "id": "p18-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "せめて怒鳴ってくれェェェ!!",
+          "en": "At least YELL at meeee!!"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.5064,
+          0.2981,
+          0.9846,
+          0.5221
+        ],
+        "5": [
+          0.0154,
+          0.5402,
+          0.9846,
+          0.9892
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.4936,
+          0.5221
+        ]
+      },
+      "lines": [
+        {
+          "id": "p19-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "はい、二番の方こちら",
+          "en": "Number two, this way please."
+        },
+        {
+          "id": "p19-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "十一月、第二土曜。団地の集会所。",
+          "en": "November, the second Saturday. The complex's community hall."
+        },
+        {
+          "id": "p19-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ほら、自分でつなげたよ",
+          "en": "Look, I connected it myself."
+        },
+        {
+          "id": "p19-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ついでに、住民票もここで。近いねえ",
+          "en": "And while I'm here, my resident certificate. So close."
+        },
+        {
+          "id": "p19-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "職員の力が、ちゃんと仕事になりました",
+          "en": "Our staff's skills became real public service."
+        },
+        {
+          "id": "p19-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "テツさんの副業収入、ゼロです",
+          "en": "Tetsu-san's side-job income: zero."
+        },
+        {
+          "id": "p19-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……『会社で働く兼業も、対象』……？",
+          "en": "...\"Side jobs working for a company are also eligible\"...?"
+        },
+        {
+          "id": "p19-5-3",
+          "panel": 5,
+          "type": "caption",
+          "ja": "お代は全額返金。今度は本業で案内係。",
+          "en": "Every fee refunded. Now he's a guide, on his main job."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p20-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれを雇う会社を、おれが作ればいいんだ!!",
+          "en": "I'll just start a company that hires ME!!"
+        },
+        {
+          "id": "p20-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "それも、許可の外です",
+          "en": "That's outside your approval, too."
+        }
+      ]
+    }
+  ]
+}

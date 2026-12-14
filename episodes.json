@@ -5157,6 +5157,160 @@
         "niconico": "https://manga.nicovideo.jp/watch/mg1185895",
         "pixiv": "https://www.pixiv.net/artworks/153059548"
       }
+    },
+    {
+      "id": "33",
+      "number": 33,
+      "title": "副業、許可ください",
+      "subtitle": "兼業許可（サイド・ハッスル）",
+      "summary": "「兼業許可の基準を公表」の回覧が回った秋。団地で電球を替えただけのテツの部屋の前に、お礼の封筒の行列ができた――「許可さえ取れば、副業し放題!!」。テツは申請書を握って人事課へ走る。",
+      "published": "2026-12-14",
+      "tags": [
+        "公務員の副業",
+        "兼業許可",
+        "地方公務員法",
+        "人事課",
+        "団地",
+        "出張窓口"
+      ],
+      "title_en": "Side Job, Please Approve",
+      "subtitle_en": "Outside Work Permits",
+      "summary_en": "Autumn: a city memo announces the criteria for approving staff side jobs are now public. Tetsu only changed a light bulb for a neighbor in the housing complex, yet the next morning there is a line of thank-you envelopes outside his door. \"Get approved, and I can side-hustle all I want!!\" Application in hand, Tetsu dashes to HR.",
+      "explain": {
+        "points": [
+          "公務員の副業は「禁止」ではなく「許可制」です。報酬をもらって仕事をするなら、任命権者の許可が要ります（地方公務員法38条）。",
+          "2025年、国は自治体に、兼業許可の基準を具体的に決めて公表するよう助言しました。「解禁」ではなく「基準をはっきりさせた」ものです。",
+          "許可の考え方は主に4つ。勤務時間の外であること、本業に支障がないこと、職務と利害関係がないこと、公務の信用を傷つけないこと。",
+          "許可は申請した仕事の中身にだけ出ます。市役所の手続きの代行のように職場と利害が重なる仕事や、勤務時間中の副業は認められません。",
+          "梨ヶ坂市の兼業許可の基準、尾根平団地、便利屋の値段は、作中だけの架空の設定です。"
+        ],
+        "sources": []
+      },
+      "pages": [
+        "p00.webp",
+        "p01.webp",
+        "p02.webp",
+        "p03.webp",
+        "p04.webp",
+        "p05.webp",
+        "p06.webp",
+        "p07.webp",
+        "p08.webp",
+        "p09.webp",
+        "p10.webp",
+        "p11.webp",
+        "p12.webp",
+        "p13.webp",
+        "p14.webp",
+        "p15.webp",
+        "p16.webp",
+        "p17.webp",
+        "p18.webp",
+        "p19.webp",
+        "p20.webp"
+      ],
+      "sizes": [
+        [
+          1545,
+          2246
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ]
+      ],
+      "hasCover": true,
+      "crop": {
+        "scale": 2.0,
+        "box": [
+          16,
+          16,
+          1572,
+          2230
+        ]
+      },
+      "genres": [
+        "市役所の働き方",
+        "町内会・団地",
+        "時事",
+        "お金・税"
+      ]
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",
