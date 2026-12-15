@@ -5315,6 +5315,168 @@
         "niconico": "https://manga.nicovideo.jp/watch/mg1187014",
         "pixiv": "https://www.pixiv.net/artworks/153221893"
       }
+    },
+    {
+      "id": "34",
+      "number": 34,
+      "title": "億り人、四〇一号室",
+      "subtitle": "暗号資産の乱高下（ボラティリティ）",
+      "summary": "十一月の終わり、商店街に黒い車で帰ってきたのは、ビットコインで当てた若き億り人・高下ジュン。町じゅうにおごりまくる元「子分」に、テツはあっさり子分入り。お駄賃はコインで――「寝てても増えるぅぅ!!」。",
+      "published": "2026-12-17",
+      "tags": [
+        "暗号資産",
+        "ビットコイン",
+        "億り人",
+        "給料のデジタル払い",
+        "労働基準法",
+        "団地"
+      ],
+      "title_en": "The Crypto Millionaire of Room 401",
+      "subtitle_en": "Crypto Volatility",
+      "summary_en": "Late November: a black car rolls into the shopping street carrying Jun Koge, a young man who struck it rich on Bitcoin. He treats the whole town, and Tetsu, who once bossed him around as a kid, signs up as his lackey on the spot. The pay? In coins. \"It grows even while I sleep!!\"",
+      "pages": [
+        "p00.webp",
+        "p01.webp",
+        "p02.webp",
+        "p03.webp",
+        "p04.webp",
+        "p05.webp",
+        "p06.webp",
+        "p07.webp",
+        "p08.webp",
+        "p09.webp",
+        "p10.webp",
+        "p11.webp",
+        "p12.webp",
+        "p13.webp",
+        "p14.webp",
+        "p15.webp",
+        "p16.webp",
+        "p17.webp",
+        "p18.webp",
+        "p19.webp"
+      ],
+      "sizes": [
+        [
+          1545,
+          2246
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ],
+        [
+          1556,
+          2214
+        ]
+      ],
+      "hasCover": true,
+      "crop": {
+        "scale": 2.0,
+        "box": [
+          16,
+          16,
+          1572,
+          2230
+        ]
+      },
+      "explain": {
+        "points": [
+          "ビットコインなどの暗号資産は、短い時間で値が大きく動きます。2026年12月3日には、暗号が破られるかもしれないという不安が広がり、一時はその日の始めの値から1割以上下がりました。",
+          "きっかけとされる米政府機関の声明は、AIの進歩が今の暗号に影響しうるという内容で、ビットコインの暗号が実際に破られたわけではありません。作中のニュースは、以前からある量子コンピューターへの心配と合わせて描いています。",
+          "借金で「倍がけ」する取引（レバレッジ）は、値が下がると自動で決済され、見ていない間にお金を失うことがあります。日本の登録業者で個人ができるのは2倍までで、ジュンの「十倍」は国内の業者ではできません。",
+          "会社員の賃金は、原則として通貨で支払います（労働基準法24条）。本人が同意すれば、国が指定した業者の口座で受け取る「デジタル払い」もできますが、暗号資産での支払いは認められていません。",
+          "公務員の給与も、法律や条例で特に認められた場合を除き、通貨で、直接、全額を支払います（地方公務員法25条）。",
+          "この話は制度の紹介で、投資をすすめるものではありません。登場人物、尾根平団地、作中の金額は架空です。"
+        ],
+        "sources": [
+          {
+            "label": "OANDA証券「ビットコイン急落」（2026年12月4日）",
+            "url": "https://www.oanda.jp/lab-education/market_news/20261204_bitcoin_plunge_gold/"
+          },
+          {
+            "label": "金融庁「コメントの概要及びコメントに対する金融庁の考え方」（証拠金の規制）",
+            "url": "https://www.fsa.go.jp/news/r1/sonota/20200403/01.pdf"
+          },
+          {
+            "label": "厚生労働省「資金移動業者の口座への賃金支払（賃金のデジタル払い）について」",
+            "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03_00028.html"
+          }
+        ]
+      },
+      "genres": [
+        "時事",
+        "町内会・団地",
+        "お金・税"
+      ]
     }
   ],
   "_oneshotsの説明": "作者の読み切り。話数の一覧・公開予定・ニコニコ/pixivの数・SEOの話の一覧には入れない。読む画面は yomikiri/<id>/（reader.js が episodes の次にここを探す）",

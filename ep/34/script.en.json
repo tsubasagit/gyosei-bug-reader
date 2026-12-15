@@ -1,0 +1,1509 @@
+{
+  "episode": "34",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4625
+        ],
+        "2": [
+          0.4113,
+          0.4806,
+          0.9846,
+          0.7498
+        ],
+        "3": [
+          0.0154,
+          0.4806,
+          0.3985,
+          0.7498
+        ],
+        "4": [
+          0.5116,
+          0.7678,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.0154,
+          0.7678,
+          0.4987,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p1-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "尾根平団地5号棟。",
+          "en": "Onehira Housing Complex, Building 5."
+        },
+        {
+          "id": "p1-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "十一月の終わり。",
+          "en": "The end of November."
+        },
+        {
+          "id": "p1-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "億……",
+          "en": "A hundred million..."
+        },
+        {
+          "id": "p1-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "億り人は、朝五時に起きる！",
+          "en": "Crypto millionaires get up at five a.m.!",
+          "note": "\"Okuribito\" (oku = 100 million) is slang for someone whose crypto or stock holdings have passed 100 million yen."
+        },
+        {
+          "id": "p1-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……二千百八十円",
+          "en": "...2,180 yen."
+        },
+        {
+          "id": "p1-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "十円も逃がすかぁ!!",
+          "en": "Not even ten yen gets away from meee!!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "panels": {
+        "1": [
+          0.5257,
+          0.0108,
+          0.9846,
+          0.495
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.5129,
+          0.2439
+        ],
+        "3": [
+          0.0154,
+          0.262,
+          0.5129,
+          0.495
+        ],
+        "4": [
+          0.0154,
+          0.5131,
+          0.9846,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p2-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "翌日、土曜。",
+          "en": "The next day, Saturday."
+        },
+        {
+          "id": "p2-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "試食で昼メシ、完了",
+          "en": "Free samples. Lunch: done."
+        },
+        {
+          "id": "p2-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "久しぶり。5階の兄ちゃん",
+          "en": "Long time no see, big guy from the 5th floor."
+        },
+        {
+          "id": "p2-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……だれ？",
+          "en": "...Who?"
+        },
+        {
+          "id": "p2-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "あんな車、坂を上れたんだねえ",
+          "en": "I can't believe a car like that made it up the hill."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0379,
+          0.3985,
+          0.3071
+        ],
+        "3": [
+          0.1144,
+          0.3252,
+          0.8856,
+          0.6865
+        ],
+        "4": [
+          0.6697,
+          0.7046,
+          0.9846,
+          0.9259
+        ],
+        "5": [
+          0.3419,
+          0.7046,
+          0.6568,
+          0.9259
+        ],
+        "6": [
+          0.0154,
+          0.7046,
+          0.3303,
+          0.9259
+        ]
+      },
+      "lines": [
+        {
+          "id": "p3-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "401のばあちゃんちの、ジュン。",
+          "en": "It's Jun. From my grandma's place, 401."
+        },
+        {
+          "id": "p3-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "このカード、覚えてる？",
+          "en": "Remember this card?"
+        },
+        {
+          "id": "p3-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "お前のデッキ、全部おれのもんだ！",
+          "en": "Your whole deck belongs to ME now!"
+        },
+        {
+          "id": "p3-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "勝った子も、負けた子も、一個ずつね",
+          "en": "One each. For the kid who won, and the kid who lost."
+        },
+        {
+          "id": "p3-3-3",
+          "panel": 3,
+          "type": "caption",
+          "ja": "十四年前。5号棟の階段。",
+          "en": "Fourteen years ago. The stairs of Building 5."
+        },
+        {
+          "id": "p3-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "今日の商店街、全部おれのおごり",
+          "en": "Today, the whole shopping street is on me."
+        },
+        {
+          "id": "p3-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "おれは施しは受けねえ",
+          "en": "I don't take handouts."
+        },
+        {
+          "id": "p3-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "ジュンさまぁぁ!!",
+          "en": "Lord Juuun!!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.0154,
+          0.2981,
+          0.9846,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p4-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "子分一号、あおぎまーす！",
+          "en": "Lackey No. 1, fanning away!"
+        },
+        {
+          "id": "p4-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "テツ、何してるの!?",
+          "en": "Tetsu, what are you DOING!?"
+        },
+        {
+          "id": "p4-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "時給、出てます？",
+          "en": "Are you getting paid for that?"
+        },
+        {
+          "id": "p4-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "君には、未来をあげる",
+          "en": "To you, I give the future."
+        },
+        {
+          "id": "p4-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "い、一万円が、スマホに住みついた!!",
+          "en": "T-ten thousand yen just moved into my phone!!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.4137
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.4137
+        ],
+        "3": [
+          0.4113,
+          0.4318,
+          0.9846,
+          0.701
+        ],
+        "4": [
+          0.0154,
+          0.4318,
+          0.3985,
+          0.701
+        ],
+        "5": [
+          0.4113,
+          0.7191,
+          0.9846,
+          0.9883
+        ],
+        "6": [
+          0.0154,
+          0.7191,
+          0.3985,
+          0.9883
+        ]
+      },
+      "lines": [
+        {
+          "id": "p5-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "寝てても増えるぅぅ!!",
+          "en": "It grows even while I sleeeep!!"
+        },
+        {
+          "id": "p5-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "下がることもあるのよ",
+          "en": "It can go down too, you know."
+        },
+        {
+          "id": "p5-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "荷物持ち、時給はコインで",
+          "en": "Carry my bags. I'll pay you by the hour, in coins."
+        },
+        {
+          "id": "p5-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "上がれば、時給三倍……",
+          "en": "If it goes up, that's triple my hourly wage..."
+        },
+        {
+          "id": "p5-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "給料は、お金で払う決まりよ。労働基準法24条",
+          "en": "Wages have to be paid in money. Labor Standards Act, Article 24."
+        },
+        {
+          "id": "p5-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "暗号資産で時給は、ダメ。ショータくんは円よ",
+          "en": "No paying by the hour in crypto. Shota gets yen."
+        },
+        {
+          "id": "p5-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "じゃ、円で",
+          "en": "Yen, then."
+        },
+        {
+          "id": "p5-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "つまんない",
+          "en": "Boring."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.6251
+        ],
+        "5": [
+          0.0154,
+          0.6432,
+          0.3342,
+          0.9702
+        ]
+      },
+      "lines": [
+        {
+          "id": "p6-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "給料、全部コインでください!!",
+          "en": "Please pay my whole salary in coins!!"
+        },
+        {
+          "id": "p6-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "月曜。",
+          "en": "Monday."
+        },
+        {
+          "id": "p6-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "給与は通貨で直接全額。例外は法律か条例だけです",
+          "en": "Salaries are paid in currency, directly, and in full. The only exceptions are set by law or ordinance."
+        },
+        {
+          "id": "p6-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "地方公務員法25条。源田くんのは、円で全額です",
+          "en": "Local Public Service Act, Article 25. Yours, Genda, will be in yen, in full."
+        },
+        {
+          "id": "p6-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "じゃ、給料日に全部換えてくる！",
+          "en": "Then I'll swap it all on payday!"
+        },
+        {
+          "id": "p6-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "……今日は、少し下がっていますね",
+          "en": "...Down a little today, I see."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "panels": {
+        "1": [
+          0.5116,
+          0.0108,
+          0.9846,
+          0.2322
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.4987,
+          0.2322
+        ],
+        "3": [
+          0.6015,
+          0.2502,
+          0.9846,
+          0.5194
+        ],
+        "4": [
+          0.0154,
+          0.2502,
+          0.5887,
+          0.5194
+        ],
+        "5": [
+          0.0154,
+          0.5375,
+          0.9846,
+          0.9864
+        ]
+      },
+      "lines": [
+        {
+          "id": "p7-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "キーンコーン",
+          "en": "Ding-dong."
+        },
+        {
+          "id": "p7-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "月曜から水曜まで。",
+          "en": "Monday through Wednesday."
+        },
+        {
+          "id": "p7-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "苦しゅうない。お駄賃、今日の分",
+          "en": "You may approach. Here is today's allowance."
+        },
+        {
+          "id": "p7-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "ジュンさま、今日も上がってまーす！",
+          "en": "Lord Jun, it's up again todaaay!"
+        },
+        {
+          "id": "p7-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "二十万……!!",
+          "en": "Two hundred thousand...!!"
+        },
+        {
+          "id": "p7-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "あと五百倍で、億……",
+          "en": "Five hundred times more, and it's a hundred million..."
+        },
+        {
+          "id": "p7-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "僕、円で正解だったのかな",
+          "en": "Was I right to take the yen?"
+        },
+        {
+          "id": "p7-5-3",
+          "panel": 5,
+          "type": "speech",
+          "ja": "正解よ。今夜から見張りに行くわ",
+          "en": "You were. I'm going along tonight to keep an eye on them."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "panels": {
+        "1": [
+          0.347,
+          0.0108,
+          0.9846,
+          0.6829
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3342,
+          0.2349
+        ],
+        "3": [
+          0.0154,
+          0.2529,
+          0.3342,
+          0.589
+        ],
+        "4": [
+          0.4113,
+          0.701,
+          0.9846,
+          0.9702
+        ],
+        "5": [
+          0.0154,
+          0.701,
+          0.3985,
+          0.9702
+        ]
+      },
+      "lines": [
+        {
+          "id": "p8-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "庶民よ、ひれ伏せぇい!!",
+          "en": "Commoners, bow down before meee!!"
+        },
+        {
+          "id": "p8-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ママぁ……",
+          "en": "Mommyyy..."
+        },
+        {
+          "id": "p8-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "よーしよし、すぐ上がりまちゅよ",
+          "en": "There, there. It'll go wight back up."
+        },
+        {
+          "id": "p8-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "あの人、チャートで人格が変わるの？",
+          "en": "Does his personality change with the chart?"
+        },
+        {
+          "id": "p8-4-2",
+          "panel": 4,
+          "type": "speech",
+          "ja": "上がると殿様、下がると五歳です",
+          "en": "Up, he's a feudal lord. Down, he's five years old."
+        },
+        {
+          "id": "p8-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "九時なんで、帰ります",
+          "en": "It's nine, so I'm going home."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4625
+        ],
+        "2": [
+          0.6697,
+          0.4806,
+          0.9846,
+          0.7019
+        ],
+        "3": [
+          0.3419,
+          0.4806,
+          0.6568,
+          0.7019
+        ],
+        "4": [
+          0.0154,
+          0.4806,
+          0.3303,
+          0.7019
+        ],
+        "5": [
+          0.6015,
+          0.72,
+          0.9846,
+          0.9892
+        ],
+        "6": [
+          0.0154,
+          0.72,
+          0.5887,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p9-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "量子コンピューターで暗号が解けるかもって",
+          "en": "They say quantum computers might be able to break the encryption."
+        },
+        {
+          "id": "p9-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "12月3日（木）夕方。",
+          "en": "Thursday, December 3. Early evening."
+        },
+        {
+          "id": "p9-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "みんな売ってます",
+          "en": "Everyone's selling."
+        },
+        {
+          "id": "p9-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "量子？ 庶民の言葉は分からん",
+          "en": "Quantum? I do not speak Commoner."
+        },
+        {
+          "id": "p9-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "まさか、借金して倍がけしてないわよね",
+          "en": "Don't tell me you borrowed money to multiply your bet."
+        },
+        {
+          "id": "p9-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "十倍♪",
+          "en": "Ten times♪",
+          "note": "In Japan, licensed exchanges may offer individuals at most 2x leverage on crypto. Ten times is not available from them."
+        },
+        {
+          "id": "p9-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "おれも十倍で！",
+          "en": "Ten times for me too!"
+        },
+        {
+          "id": "p9-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "貧乏で弾かれた!!",
+          "en": "Rejected for being broke!!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.692
+        ],
+        "2": [
+          0.4113,
+          0.71,
+          0.9846,
+          0.9792
+        ],
+        "3": [
+          0.0154,
+          0.71,
+          0.3985,
+          0.9792
+        ]
+      },
+      "lines": [
+        {
+          "id": "p10-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれたちの未来に、カンパーイ!!",
+          "en": "To our future, CHEEEERS!!"
+        },
+        {
+          "id": "p10-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "あれ、線が……",
+          "en": "Huh? The line..."
+        },
+        {
+          "id": "p10-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "午後六時。",
+          "en": "Six p.m."
+        },
+        {
+          "id": "p10-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "う、売る!!　売るぞおれは!!",
+          "en": "S-sell!! I'm selling!!"
+        },
+        {
+          "id": "p10-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "見せちゃだめぇぇ!!",
+          "en": "Don't let it seeee!!"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5257,
+          0.4833,
+          0.9846,
+          0.9675
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.5129,
+          0.7164
+        ],
+        "4": [
+          0.1812,
+          0.7344,
+          0.5129,
+          0.9675
+        ]
+      },
+      "lines": [
+        {
+          "id": "p11-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "量子が全部見てる!!",
+          "en": "The quantum is watching everything!!"
+        },
+        {
+          "id": "p11-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "おれのスマホぉ！ まだ売ってねえ！",
+          "en": "My phooone! I haven't sold yet!"
+        },
+        {
+          "id": "p11-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "冷やせば、量子も止まる！",
+          "en": "If we chill them, the quantum will stop too!"
+        },
+        {
+          "id": "p11-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "関係ないわよ！",
+          "en": "That has nothing to do with it!"
+        },
+        {
+          "id": "p11-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "僕のスマホ、円しか入ってないんで",
+          "en": "There's nothing but yen in my phone."
+        },
+        {
+          "id": "p11-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "はい閉店、おつかれさん",
+          "en": "Closing up. Good work today."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4598
+        ],
+        "2": [
+          0.4113,
+          0.4779,
+          0.9846,
+          0.7471
+        ],
+        "3": [
+          0.0154,
+          0.4779,
+          0.3985,
+          0.7471
+        ],
+        "4": [
+          0.7532,
+          0.7651,
+          0.9846,
+          0.9277
+        ],
+        "5": [
+          0.0154,
+          0.7651,
+          0.4936,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p12-1-1",
+          "panel": 1,
+          "type": "caption",
+          "ja": "――主人は、演歌を聞きながら帰った。",
+          "en": "--The butcher walked home listening to enka ballads."
+        },
+        {
+          "id": "p12-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "鍵は、主人の家。",
+          "en": "The key is at his house."
+        },
+        {
+          "id": "p12-1-3",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……待てって言ったのに",
+          "en": "...I told him to wait."
+        },
+        {
+          "id": "p12-1-4",
+          "panel": 1,
+          "type": "speech",
+          "ja": "兄ちゃん、寒くないですか",
+          "en": "Aren't you cold, big guy?"
+        },
+        {
+          "id": "p12-1-5",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……お前、誰だ",
+          "en": "...Who ARE you?"
+        },
+        {
+          "id": "p12-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ばあちゃん、兄ちゃんのことほめてましたよ。強いって",
+          "en": "Grandma used to praise you, you know. She said you were strong."
+        },
+        {
+          "id": "p12-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "あのとき負けたの、うれしかったんです",
+          "en": "Losing to you back then... it actually made me happy."
+        },
+        {
+          "id": "p12-4-1",
+          "panel": 4,
+          "type": "caption",
+          "ja": "午後九時台。",
+          "en": "A little after nine p.m."
+        },
+        {
+          "id": "p12-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "なんか今、店の中で光らなかったか",
+          "en": "Did something just light up inside the shop?"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.6251
+        ],
+        "5": [
+          0.0154,
+          0.6432,
+          0.3342,
+          0.8672
+        ]
+      },
+      "lines": [
+        {
+          "id": "p13-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "なんだこりゃ、スマホの冷凍か？",
+          "en": "What the heck? Frozen phones?"
+        },
+        {
+          "id": "p13-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "翌朝。",
+          "en": "The next morning."
+        },
+        {
+          "id": "p13-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "はーっ、はーっ",
+          "en": "Haah, haah..."
+        },
+        {
+          "id": "p13-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "…………",
+          "en": "............"
+        },
+        {
+          "id": "p13-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "……貧乏で、助かった、のか？",
+          "en": "...Being broke... saved me?"
+        },
+        {
+          "id": "p13-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "借金の倍がけは、下がると勝手に決済されるの",
+          "en": "When you bet with borrowed money and the price drops, your position gets closed automatically."
+        },
+        {
+          "id": "p13-5-2",
+          "panel": 5,
+          "type": "speech",
+          "ja": "見てない間にね",
+          "en": "While you're not looking."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5257,
+          0.4833,
+          0.9846,
+          0.9675
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.5129,
+          0.7164
+        ],
+        "4": [
+          0.0154,
+          0.7344,
+          0.2468,
+          0.897
+        ]
+      },
+      "lines": [
+        {
+          "id": "p14-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "リース、止まってますんで",
+          "en": "Your lease payments have stopped, so..."
+        },
+        {
+          "id": "p14-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……コートも、リースか",
+          "en": "...The coat was leased too?"
+        },
+        {
+          "id": "p14-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "寒……",
+          "en": "Cold..."
+        },
+        {
+          "id": "p14-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "勝った日も負けた日も、一個ね",
+          "en": "One each, on the days you win and the days you lose."
+        },
+        {
+          "id": "p14-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "住むとこ、ないや",
+          "en": "I've got nowhere to live."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.0154,
+          0.2981,
+          0.9846,
+          0.7471
+        ],
+        "4": [
+          0.5064,
+          0.7651,
+          0.9846,
+          0.9892
+        ],
+        "5": [
+          0.0154,
+          0.7651,
+          0.4936,
+          0.9892
+        ]
+      },
+      "lines": [
+        {
+          "id": "p15-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "……ばあちゃんの部屋だ",
+          "en": "...That's Grandma's apartment."
+        },
+        {
+          "id": "p15-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "町でいちばん安いのは、ここの5階だ",
+          "en": "The cheapest place in town is the fifth floor here."
+        },
+        {
+          "id": "p15-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "でも5階はおれのだ",
+          "en": "But the fifth floor's mine."
+        },
+        {
+          "id": "p15-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "一部屋、頼む",
+          "en": "One apartment. Please."
+        },
+        {
+          "id": "p15-3-2",
+          "panel": 3,
+          "type": "speech",
+          "ja": "申込みと審査は、ちゃんとしますよ",
+          "en": "You'll go through the application and the screening like everyone else."
+        },
+        {
+          "id": "p15-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "でも、空いてはいます",
+          "en": "But yes, we do have a vacancy."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "panels": {
+        "1": [
+          0.4113,
+          0.0108,
+          0.9846,
+          0.28
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.3985,
+          0.28
+        ],
+        "3": [
+          0.347,
+          0.2981,
+          0.9846,
+          0.9702
+        ],
+        "4": [
+          0.0154,
+          0.2981,
+          0.3342,
+          0.6251
+        ],
+        "5": [
+          0.0154,
+          0.6432,
+          0.3342,
+          0.8672
+        ]
+      },
+      "lines": [
+        {
+          "id": "p16-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "課長……？",
+          "en": "Chief...?"
+        },
+        {
+          "id": "p16-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "翌週の月曜。",
+          "en": "Monday of the following week."
+        },
+        {
+          "id": "p16-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "三万円が、二万五千円になりました",
+          "en": "My thirty thousand yen has become twenty-five thousand."
+        },
+        {
+          "id": "p16-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "おれはタダの分だから、全部もうけ",
+          "en": "I got mine for free, so it's all profit."
+        },
+        {
+          "id": "p16-5-1",
+          "panel": 5,
+          "type": "speech",
+          "ja": "最初から言ってたでしょ!!",
+          "en": "I told you from the very start!!"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "panels": {
+        "1": [
+          0.0154,
+          0.0108,
+          0.9846,
+          0.4652
+        ],
+        "2": [
+          0.5064,
+          0.4833,
+          0.9846,
+          0.9874
+        ],
+        "3": [
+          0.0154,
+          0.4833,
+          0.4936,
+          0.9874
+        ]
+      },
+      "lines": [
+        {
+          "id": "p17-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ぜえ……一階、上がりすぎた",
+          "en": "*Wheeze*... went up one floor too many."
+        },
+        {
+          "id": "p17-1-2",
+          "panel": 1,
+          "type": "speech",
+          "ja": "兄ちゃん、401です",
+          "en": "Big guy, it's 401."
+        },
+        {
+          "id": "p17-1-3",
+          "panel": 1,
+          "type": "caption",
+          "ja": "その週の土曜。",
+          "en": "Saturday of that week."
+        },
+        {
+          "id": "p17-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "なんで、タダで運ぶんですか",
+          "en": "Why are you carrying it all for free?"
+        },
+        {
+          "id": "p17-2-2",
+          "panel": 2,
+          "type": "speech",
+          "ja": "……ばあちゃんに、コロッケおごってもらったからな",
+          "en": "...Your grandma bought me a croquette once."
+        },
+        {
+          "id": "p17-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……十四年前の、ですか",
+          "en": "...You mean the one fourteen years ago?"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "panels": {
+        "1": [
+          0.5064,
+          0.0108,
+          0.9846,
+          0.5149
+        ],
+        "2": [
+          0.0154,
+          0.0108,
+          0.4936,
+          0.5149
+        ],
+        "3": [
+          0.0154,
+          0.533,
+          0.9846,
+          0.9874
+        ]
+      },
+      "lines": [
+        {
+          "id": "p18-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "引っ越し祝いだ。返せよ",
+          "en": "A housewarming gift. Pay me back."
+        },
+        {
+          "id": "p18-1-2",
+          "panel": 1,
+          "type": "caption",
+          "ja": "引っ越しの日の夕方。5号棟401。",
+          "en": "Early evening on moving day. Building 5, Apartment 401."
+        },
+        {
+          "id": "p18-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "億にして、返します",
+          "en": "I'll pay it back as a hundred million."
+        },
+        {
+          "id": "p18-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "千円から、ふはははは!!",
+          "en": "From a thousand yen, mwahahahaha!!"
+        },
+        {
+          "id": "p18-3-2",
+          "panel": 3,
+          "type": "caption",
+          "ja": "その夜。",
+          "en": "That night."
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "panels": {
+        "1": [
+          0.6697,
+          0.0108,
+          0.9846,
+          0.2322
+        ],
+        "2": [
+          0.3419,
+          0.0108,
+          0.6568,
+          0.2322
+        ],
+        "3": [
+          0.0154,
+          0.0108,
+          0.3303,
+          0.2322
+        ],
+        "4": [
+          0.4113,
+          0.2502,
+          0.9846,
+          0.5194
+        ],
+        "5": [
+          0.0154,
+          0.2502,
+          0.3985,
+          0.5194
+        ],
+        "6": [
+          0.0154,
+          0.5375,
+          0.9846,
+          0.9864
+        ]
+      },
+      "lines": [
+        {
+          "id": "p19-1-1",
+          "panel": 1,
+          "type": "speech",
+          "ja": "ふはははは!!",
+          "en": "Mwahahahaha!!"
+        },
+        {
+          "id": "p19-2-1",
+          "panel": 2,
+          "type": "speech",
+          "ja": "ママぁぁ！",
+          "en": "Mommyyyy!"
+        },
+        {
+          "id": "p19-3-1",
+          "panel": 3,
+          "type": "speech",
+          "ja": "……三千円、もうかった",
+          "en": "...Made three thousand yen."
+        },
+        {
+          "id": "p19-4-1",
+          "panel": 4,
+          "type": "speech",
+          "ja": "庶民よぉぉ!!",
+          "en": "Commonerrrs!!"
+        },
+        {
+          "id": "p19-6-1",
+          "panel": 6,
+          "type": "speech",
+          "ja": "真下の億り人、うるせええ!!",
+          "en": "Hey, millionaire downstairs, SHUT UUUP!!"
+        },
+        {
+          "id": "p19-6-2",
+          "panel": 6,
+          "type": "speech",
+          "ja": "兄ちゃん、上がった！ 億まであと十万倍！",
+          "en": "It went up, big guy! Only a hundred thousand times more to a hundred million!"
+        }
+      ]
+    }
+  ]
+}
