@@ -4,5 +4,24 @@
     "url": "https://x.com/tsubasatwi",
     "handle": "@tsubasatwi"
   },
-  "schedule": []
+  "schedule": [
+    {
+      "number": 35,
+      "title": "サンタ、三百人待ち",
+      "subtitle": "サンタの訪問（サンタ・デリバリー）",
+      "date": "2026-12-21",
+      "genres": [
+        "イベント",
+        "商店街・産業",
+        "町内会・団地",
+        "時事"
+      ],
+      "cover": "assets/upcoming/35.webp"
+    }
+  ],
+  "next": {
+    "number": 35,
+    "title": "サンタ、三百人待ち",
+    "date": "2026-12-21"
+  }
 }
